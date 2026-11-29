@@ -35,6 +35,7 @@ What direct geometry, packaging, sealing, injector-targeting, and service eviden
 | INT-SRC-001 | [COMP-0005](../components/COMP-0005-2022-mt10-throttle-body-assembly.md) | Repository component record | Current project record for the purchased owner-reported MT-10 candidate with measured candidate geometry and remaining unresolved dimensions. It does not establish physical compatibility or transfer donor-system facts to the physical candidate. |
 | INT-SRC-002 | *Yamaha 2022 MT-10 / MT-10SP Service Manual*, LIT-11616-35-64, B5Y-28197-10, 2022 MT-10 / MT-10SP, MT10N / MT10NC / MT10SPN / MT10SPNC | Yamaha service manual, recorded through COMP-0005 | The documented donor system uses a throttle-body assembly. `THROTTLE BODIES / Removing the throttle bodies` begins on printed page 7-9; its removal table on 7-10 lists 4 throttle-body joint clamp screws, the throttle-body assembly, and 2 throttle-body joints. This is donor-system construction and removal/service evidence only, not proof that the purchased physical candidate is identical. The printed removal/interface reference is 7-9–7-10. This source supplies no recorded dimensions, centre spacing, insertion depth, angle, joint part numbers, cylinder-head mounting geometry, or XJ compatibility. |
 | INT-SRC-003 | Owner-reported XJ intake photographic measurements | Owner-reported photographs showing calipers | Values are readings reported from photographs. They are not Yamaha specifications, direct measurements under this record, measurements verified on XJ900S-01, or evidence of MT-10 compatibility. |
+| INT-SRC-004 | [XJ cylinder-head owner measurement record](evidence/RESEARCH-0006-xj-cylinder-head-owner-measurements.md) | Owner-reported physical readings and separately identified calculations | November 2026 measurements; original images, methods and measurement uncertainty still require verification. Includes historical photogrammetric estimate and subsequent prototype proposals, not a released design. |
 
 Owner direct measurement and separate CAD evidence: [RESEARCH-0006 measurement record](evidence/RESEARCH-0006-mt10-throttle-body-direct-measurements.md). This is evidence about the on-hand candidate only, not donor-manual specifications.
 
@@ -52,7 +53,7 @@ A matching nominal diameter does not establish compatibility. It cannot alone es
 
 ### 1. XJ cylinder-head interface
 
-Required future evidence is intake-port geometry at a defined datum, mounting fastener geometry, intake-joint attachment geometry, head-side seal geometry, port centre spacing, runner angle, and available clearance.
+Owner-reported cylinder-head dimensions and spacing readings are now recorded in [the XJ evidence record](evidence/RESEARCH-0006-xj-cylinder-head-owner-measurements.md). They remain Unverified for design release. Required future evidence includes datum-controlled individual port profiles and X/Y centre coordinates, mounting-fastener X/Y coordinates and geometry, intake-joint attachment and head-side sealing geometry, runner angles and clearance.
 
 ### 2. XJ original intake-joint interface
 
@@ -88,19 +89,19 @@ See the [evidence record](evidence/RESEARCH-0006-mt10-throttle-body-direct-measu
 
 ### 4. Four-cylinder array compatibility
 
-Per-runner diameter compatibility and complete four-cylinder compatibility are separate questions. Direct measurements must compare XJ spacing 1–2, 2–3, and 3–4 against the corresponding MT-10 spacings; accumulated outer-runner offset; angular mismatch; and axial mismatch. The MT-10 spacings are 84.0 mm each; this does not establish four-cylinder compatibility until equivalent XJ spacing and relevant angles/offsets are directly measured. The final axial relationship remains unresolved.
+Per-runner diameter compatibility and complete four-cylinder compatibility are separate questions. The owner-reported direct XJ spacing readings are 72.48 / 102.00 / 72.48 mm. Edge-based working estimates are 72.95 / 105.215 / 72.58 mm, subject to the geometric assumptions and discrepancy analysis in the XJ evidence record. The latest central value is a calculated result, not a direct centre measurement. The MT-10 spacings are 84.0 mm each. Compare individual offsets, angular mismatch, axial mismatch and injector targeting before assessing compatibility. The similar overall centre spans do not establish alignment. The final axial relationship remains unresolved.
 
 ## Compatibility matrix
 
 | Interface parameter | XJ value | MT-10 value | Evidence class | Status | Compatibility conclusion | Required validation |
 | --- | --- | --- | --- | --- | --- | --- |
-| Head-side port geometry | Not measured | Not measured | None | Unverified | Unverified | Direct datum-controlled measurements on both interfaces. |
+| Head-side port geometry | 41.09 mm height × 33.18 mm width reported; individual profiles and datum unresolved | Not measured at an equivalent head datum | Owner-reported XJ physical reading | Unverified | Unverified | Direct datum-controlled measurements on both interfaces. |
 | XJ joint carburetor-side ID / MT-10 runner OD | 39.80 mm, owner-reported photograph | 52.0 mm engine-side OD | Owner-reported photograph / owner direct measurement | Unverified | Unverified | Direct measurements, including usable engagement and clamp zone. |
 | XJ aluminium-section ID / MT-10 internal bore | 33.80 mm, owner-reported photograph | 42.8 mm engine-side ID | Owner-reported photograph / owner direct measurement | Unverified | Unverified | Direct XJ joint measurement and later airflow assessment. |
 | XJ joint carburetor-side OD | 53.19 mm, owner-reported photograph | 52.0 mm engine-side OD | Owner-reported photograph / owner direct measurement | Unverified | Unverified | Direct XJ joint and candidate interface measurements. |
-| Centre spacing 1–2 | Not measured | 84.0 mm | Owner direct measurement, MT-10 only | Unverified | Unverified | Direct measurements at defined common datums. |
-| Centre spacing 2–3 | Not measured | 84.0 mm | Owner direct measurement, MT-10 only | Unverified | Unverified | Direct measurements at defined common datums. |
-| Centre spacing 3–4 | Not measured | 84.0 mm | Owner direct measurement, MT-10 only | Unverified | Unverified | Direct measurements at defined common datums. |
+| Centre spacing 1–2 | 72.48 mm direct reported; 72.95 mm calculated, conditional | 84.0 mm | Owner readings / calculation | Unverified | Unverified | Direct common-datum measurement and individual widths. |
+| Centre spacing 2–3 | 102.00 mm direct reported; 105.215 mm calculated from latest edge readings | 84.0 mm | Owner readings / calculation | Unverified | Unverified | Resolve 3.215 mm discrepancy; verify common datum. |
+| Centre spacing 3–4 | 72.48 mm direct reported; 72.58 mm calculated, conditional | 84.0 mm | Owner readings / calculation | Unverified | Unverified | Direct common-datum measurement and individual widths. |
 | Mating length and clamp zone | Not measured | 10.5 mm straight cylindrical section from end face; usable clamp zone unresolved | Owner direct measurement, MT-10 only | Unverified | Unverified | Direct measurement and retention/sealing evaluation. |
 | Runner angle and offsets | Not measured | Same nominal axis orientation observed; quantified angles/offsets not measured | Owner direct observation, MT-10 only | Unverified | Unverified | Direct geometry and clearance assessment. |
 | Injector targeting and envelope | Not measured | Not measured | None | Unverified | Unverified | Direct location measurement and spray-path assessment. |
@@ -119,6 +120,8 @@ The owner-reported current Fusion model includes:
 This is CAD/prototype design progress, not validation. The loft is a geometry exploration only. The 126 mm value is a current CAD construction/reference value; independent physical evidence establishing it as a physical dimension is not supplied. Successful CAD construction does not establish physical fit, airflow quality, injector targeting, sealing, structural adequacy, manufacturability, or acceptance.
 
 Packaging observations of approximately 8 mm at P2, 7 mm at P3, and 11 mm at P4 are preserved in the linked evidence with datum refinement required. They do not establish a complete clearance envelope or design constraints.
+
+For the next CAD exploration only, use a provisional XJ central pitch of 105.2 mm (rounded from 105.215 mm). Preserve the earlier model/version and verify the construction mid-plane, X/Y/Z datums, port numbering, donor groove position and the distinction between the 33.8 mm original aluminium-section bore and the head opening. The XJ evidence record contains the proposed parameter set and conditional centre offsets. This is not a report of changes already applied to Fusion.
 
 ## Injector targeting
 
@@ -148,17 +151,21 @@ Evaluate retaining the donor-side MT-10 joint interface and creating a mechanica
 
 Evaluate a new XJ-side rigid interface combined with a replaceable elastomer coupling toward the MT-10 throttle body. Geometry could address spacing and angular mismatch, while a replaceable flexible coupling could improve serviceability. Risks include custom engineering, material qualification, fatigue/vibration, sealing, manufacturing repeatability, and heat/fuel-vapour exposure. No material is selected.
 
+The owner indicated a preferred evaluation direction in the November discussion called “Concept B”: a dedicated nominal 52.00 mm adapter spigot, 42.80 mm nominal opening and replaceable elastomer coupling. This maps primarily to repository Proposal C, not repository Proposal B (retaining donor joints). It is a preference for evaluation, not acceptance of final architecture, retention method or manufacturing geometry. No axial retention function is assigned to the groove. Compare the actual OEM MT-10 joint construction and assess independent retention, usable clamp lands, sealing and stops. See the XJ evidence record for provisional geometry and limitations.
+
 ## Material and construction requirements
 
 Later options shall be evaluated for fuel-vapour resistance, oil-mist resistance, temperature suitability, vacuum sealing, vibration isolation, fatigue resistance, creep resistance, clamp retention, dimensional stability, replaceability, inspectability, manufacturability, and long-term serviceability. No TPU, silicone, polyurethane, FKM, NBR, aluminium alloy, or other specific material is selected. Final material selection requires evidence and later validation.
+
+**Status: Proposal.** Candidate materials for unpowered fit trials are a rigid print (e.g. PETG) and a flexible TPU print (e.g. 95A, not a qualified formulation). Machined EN AW-6082-T6 or 6061-T6 are candidate rigid-adapter alloys; OEM or separately qualified elastomer is a candidate for the replaceable joint. Material data, process qualification and test evidence are required before any operational use. See the XJ evidence record for the material and staged validation proposal.
 
 ## Direct measurement plan
 
 | Object | Measurement | Status | Required recorded evidence |
 | --- | --- | --- | --- |
-| XJ900S-01 | Cylinder-head intake port ID at defined datum; intake-joint head-side ID; intake-joint carb-side ID; intake-joint carb-side OD | Not measured | Datum, tool, date, object identity, photograph/evidence reference, raw values, units. |
-| XJ900S-01 | Intake-joint overall length; insertion/mating depth; usable clamp length; metal insert/aluminium-section geometry; elastomer geometry/profile; elastomer wall thickness; intake-joint angular orientation/indexing where applicable; head mounting bolt/stud spacing; head-side seal geometry | Not measured | Datum, tool, date, object identity, photograph/evidence reference, raw values, units. |
-| XJ900S-01 | Centre spacing 1–2, 2–3, and 3–4; runner angle; head datum to carb mating plane; surrounding clearance envelope | Not measured | Datum, tool, date, object identity, photograph/evidence reference, raw values, units. |
+| XJ900S-01 | Cylinder-head intake port profile at defined datum; intake-joint head-side ID; intake-joint carb-side ID; intake-joint carb-side OD | Port opening reported 41.09 × 33.18 mm; individual profiles and direct joint measurements remain outstanding | Datum, tool, date, object identity, photograph/evidence reference, raw values, units. |
+| XJ900S-01 | Intake-joint overall length; insertion/mating depth; usable clamp length; metal insert/aluminium-section geometry; elastomer geometry/profile; elastomer wall thickness; intake-joint angular orientation/indexing where applicable; head mounting bolt/stud spacing; head-side seal geometry | 61.45 mm diagonal and 58.20 mm nearest-hole centre distances reported; complete hole X/Y, identity, fastener and seal data outstanding | Datum, tool, date, object identity, photograph/evidence reference, raw values, units. |
+| XJ900S-01 | Centre spacing 1–2, 2–3, and 3–4; runner angle; head datum to carb mating plane; surrounding clearance envelope | Preliminary direct and calculated readings recorded; central discrepancy, common-datum verification, angles and envelope outstanding | Datum, tool, date, object identity, photograph/evidence reference, raw values, units. |
 | Purchased MT-10 candidate | Engine-side OD/ID, cylindrical length, groove geometry; usable clamp zone | OD 52.0 mm, ID 42.8 mm, length 10.5 mm; groove start 4.5 mm, width 3.0 mm, depth 0.95 mm recorded; groove-bottom diameter and usable clamp zone unresolved | Linked owner direct evidence; per-runner raw records and missing method metadata still required. |
 | Purchased MT-10 candidate | Centre spacing 1–2, 2–3, and 3–4; total assembly width; runner angle/offset | Spacings 84.0 mm each recorded; total width and quantified angles/offsets not measured | Linked owner direct evidence; defined datums and missing method metadata still required. |
 | Purchased MT-10 candidate | Injector position relative to runner; fuel-rail, servo, TPS, connector, and fuel-hose clearance envelopes | Not measured | Datum, tool, date, purchased-object identity, photograph/evidence reference, raw values, units. |
@@ -168,7 +175,7 @@ Later options shall be evaluated for fuel-vapour resistance, oil-mist resistance
 
 Every direct measurement shall identify defined datums, a calibrated or identified measurement tool, measurement date, test-object identity, photograph/evidence reference, raw value, and unit. Repeat measurements where useful. Do not infer dimensions from perspective photographs, and do not invent tolerances.
 
-The supplied owner direct measurements are retained with explicit metadata gaps in the evidence file. They do not establish manufacturing tolerances or complete this measurement campaign. Final axial relationship, clamp/retention design, material choice, complete clearance envelope, sealing strategy, and final adapter architecture remain unresolved.
+The supplied owner direct measurements are retained with explicit metadata gaps in the MT-10 and XJ evidence files. They do not establish manufacturing tolerances or complete this measurement campaign. Final axial relationship, clamp/retention design, material choice, complete clearance envelope, sealing strategy, and final adapter architecture remain unresolved. Use the staged measurement, CAD, unpowered prototype and validation checklist in the XJ evidence record. Prioritize common-datum port and fastener X/Y coordinates at the head sealing face.
 
 ## Safety and failure considerations
 
@@ -184,7 +191,7 @@ Later designs shall be evaluated for throttle-body removal without unnecessary e
 
 **Recommendation: Continue interface characterization**
 
-There is enough evidence to define the interface and measurement campaign, but not enough verified geometry to determine whether the purchased MT-10 throttle-body assembly can be integrated directly, through original XJ joints, through MT-10 donor joints, or through a custom adapter. No architecture is recommended or accepted.
+There is enough evidence to refine the measurement campaign and explore the owner-preferred custom hybrid prototype direction (Proposal C; conversation “Concept B”). There is not enough verified geometry to recommend a final interface architecture or establish compatibility. No architecture is accepted; the preferred evaluation direction does not supersede this technical review boundary.
 
 ## Exit criteria for this research stage
 
@@ -199,7 +206,9 @@ Prototype-feasibility evidence may support choosing the next prototype only; it 
 - Architecture boundary: [ADR-0002](../decisions/ADR-0002-three-level-control-architecture.md); Level 1 retains engine-critical fuel and any later direct throttle authority. This record does not select a throttle strategy.
 - Roadmap: [Stage 2](../implementation/roadmap.md#stage-2--requirements-and-measurement-capture) and [Stage 3](../implementation/roadmap.md#stage-3--engine-management-concept-validation).
 - Related I/O research: [RESEARCH-0002](RESEARCH-0002-level-1-io-and-trigger-requirements.md).
-- Owner direct measurement and CAD record: [RESEARCH-0006 evidence](evidence/RESEARCH-0006-mt10-throttle-body-direct-measurements.md). Further measurement records and validation test records remain outstanding.
+- Owner direct measurement and CAD record: [RESEARCH-0006 evidence](evidence/RESEARCH-0006-mt10-throttle-body-direct-measurements.md).
+- Owner-reported XJ measurements, derived geometry and prototype proposals: [XJ evidence](evidence/RESEARCH-0006-xj-cylinder-head-owner-measurements.md). Further source verification and validation test records remain outstanding.
+- Project priorities: [ADR-0004](../decisions/ADR-0004-project-priority-order.md).
 
 ## Change history
 
@@ -207,6 +216,7 @@ Dates below identify documentation updates, not measurement dates.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-11-29 | Proposed addition of November XJ owner readings, derived spacing and discrepancy, conditional CAD geometry, prototype direction and staged checks; updated matrix and measurement plan. | Preserve evidence and resolve duplicated working documentation without implying design acceptance. |
 | 2026-09-15 | Added owner direct MT-10 measurements, groove-position correction, updated measurement/matrix entries, and separate CAD progress with linked evidence. | Preserve completed characterization without implying compatibility, validation, or architecture acceptance. |
 | 2026-08-13 | Created initial intake and throttle-body interface research record. | Define the evidence-bounded measurement campaign without accepting an interface solution. |
 
