@@ -61,6 +61,9 @@ compatible until it has been confirmed.
   — separate loose on-hand/reference/test candidate; Yamaha application,
   exact function, connector identity, pinout, calibration, uaEFI
   compatibility, safety suitability, and acceptance remain unverified.
+- [COMP-0012: OSRAM LEDriving SL 7528DWP rear brake/tail light](COMP-0012-osram-7528dwp-rear-brake-tail-light.md)
+  — installed proposal with an owner-reported PASS for the unwanted instrument
+  illumination check. Full functional validation is pending.
 
 ## Navigation
 

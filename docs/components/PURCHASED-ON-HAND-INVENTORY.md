@@ -37,7 +37,8 @@ use.
 | T10/W5W instrument-cluster LED lamps | Unknown | Owner-provided installation and test evidence | Not recorded | Owner-observed installation in the XJ900S instrument cluster; retained package photograph reports `T10`, `W5W`, `194`, `COB LED`, `White`, `6000 K`, `10 pcs` as package markings only; exact manufacturer, model, part number, and electrical specifications Unknown | Installed and function-tested — 2026-09-28 | Owner-reported installation and successful functional test; retained package photograph | Not finally accepted; package claims Unverified; functional operation does not establish technical validation, regulatory compliance, or durability |
 | XSTORM H4 LED headlight | Unknown | Owner-provided installation and test evidence | Not recorded | Owner-observed installation in the XJ900S; retained package photograph reports `XSTORM`, `H4 LED`, `100W`, `60000LM`, and `Canbus`; 100 W, 60000 lm, and Canbus are package/seller claims only, not independently verified technical specifications | Installed and function-tested — 2026-09-28 | Owner-reported installation and successful low-/high-beam functional test; retained package photograph | Not finally accepted; package/seller claims Unverified; see lighting evidence boundaries below |
 | Mini LED turn indicators | Unknown | AliExpress | Not recorded | Four LED turn indicators installed, owner-observed; exact manufacturer, model, part number, and electrical specifications Unknown | Installed and function-tested — 2026-09-28 | Owner-reported installation and successful functional test: all four operate, with owner-observed normal flash rate; frequency not measured | Not finally accepted; see lighting evidence boundaries below |
-| LED replacement rear/brake lamp | Unknown | Owner-provided installation and test evidence | Not recorded | Owner-observed installation; retained product listing image identifies `Ruiandsion`, `1157`, `12 V`, `BAY15D`, `2057 / 2357 / 7528`, `White`, `3014`, and `12 SMD` as product-listing claims only | Installed and function-tested — 2026-09-28 | Owner-reported installation and successful functional test: tail/running-light and brake-light functions operate; brake light activated by both front-brake and rear-brake switches; retained product listing image | Not finally accepted; listing claims Unverified; Review: Technical Review Required; see lighting evidence boundaries below |
+| Ruiandsion rear brake/tail LED | Unknown | Owner-provided installation and test evidence | Not recorded | Owner-observed installation. The retained listing image reports `Ruiandsion`, `1157`, `12 V`, `BAY15D`, `2057 / 2357 / 7528`, `White`, `3014`, and `12 SMD` as listing claims only | Installed and tested 2026-09-28. Removed for testing 2026-10-03 and subsequently replaced | Tail/running light and brake light from both switches operated on 2026-09-28. The unwanted instrument illumination check failed. See [COMP-0012](COMP-0012-osram-7528dwp-rear-brake-tail-light.md#owner-reported-functional-tests) | Observed functional incompatibility in the current installation. Exact cause and listing claims Unverified. Review: Technical Review Required |
+| [COMP-0012: OSRAM LEDriving SL rear brake/tail LED](COMP-0012-osram-7528dwp-rear-brake-tail-light.md) | `7528DWP` | Owner-reported procurement and installation | Not recorded | Owner identifies the installed bulb as OSRAM LEDriving SL P21/5W White. Manufacturer specifications are recorded in COMP-0012 | Purchased, received and installed. Installation reported 2026-12-13 | Owner-reported functional substitution PASS for the original unwanted instrument illumination symptom | Status: Proposal. Symptom elimination Confirmed. Functional compatibility: Partially validated. Full functional validation Pending. Final component acceptance: Not accepted. Review: Technical Review Required. See [road-use restriction and fallback](#osram-7528dwp-road-use-restriction-and-fallback). |
 | Three-pin LED flasher relay | Unknown | AliExpress | Not recorded | Exact manufacturer and model Unknown; three electrical contacts reported; pinout and electrical specifications Unknown | Purchased, delivered, on hand | Owner-reported acquisition, delivery status, and physical description | Unverified; not accepted |
 
 ## YSS front-fork upgrade parts
@@ -112,10 +113,9 @@ requires its own evidence and review.
 
 ### Lighting installation and functional-test evidence — 2026-09-28
 
-**Status: Confirmed** — limited to owner-observed installation and
-owner-performed successful functional testing of the functions recorded in the
-four lighting rows above. These are owner-reported observations and tests, not
-independent technical validation.
+**Status: Confirmed** — limited to the owner-reported installation and
+functional observations from the 2026-09-28 configurations. These were
+observational functional checks.
 
 **Status: Unverified** — package/listing specifications. The retained package
 photographs and product listing image document markings/claims only; they do
@@ -135,14 +135,14 @@ is a package marking, not an installed instrument-cluster lamp count.
   frequency. It does not establish exact flash frequency, luminous intensity,
   viewing angles, electrical current/power, homologation / E-mark approval,
   regulatory compliance, or long-term reliability.
-- **LED rear/brake lamp:** Tail/running-light and brake-light operation, with
-  brake-light activation by each of the front-brake and rear-brake switches,
-  is recorded. This does not establish actual current or power, luminous
-  intensity, brightness ratio between tail and stop functions, polarity
-  architecture beyond demonstrated functional operation, optical suitability,
-  homologation / E-mark approval, regulatory compliance, or long-term
-  reliability. **Review: Technical Review Required** applies to these
-  brake-light functional claims; no completed technical review is recorded.
+- **Ruiandsion rear brake/tail LED** — The owner observed tail/running-light
+  operation and brake-light activation by each brake switch. Braking with the
+  lighting switch OFF illuminated the instruments. Current, power, luminous
+  intensity, the brake/tail intensity ratio, internal polarity architecture,
+  optical suitability, approval, regulatory compliance, and long-term
+  reliability remain unverified. The dated substitution tests are recorded in
+  [COMP-0012](COMP-0012-osram-7528dwp-rear-brake-tail-light.md#owner-reported-functional-tests).
+  **Review: Technical Review Required** applies to the brake-light observations.
 
 Installation and functional testing remain separate from technical validation,
 regulatory compliance, durability evidence, and final acceptance. No final
@@ -150,10 +150,21 @@ acceptance is recorded for these lighting items. No additional electrical,
 connector, relay pin-assignment, or load-range data is inferred from these
 results.
 
+### OSRAM 7528DWP road-use restriction and fallback
+
+The manufacturer classifies 7528DWP as off-road only and states that it has no
+ECE approval. Regulatory compliance for the intended installation is not
+established. Successful symptom elimination does not override OSRAM's
+restriction on use in exterior lighting on public roads. The conventional
+P21/5W incandescent configuration tested on 2026-12-06 is the fallback pending
+identification and validation of a compliant LED solution.
+[COMP-0012 manufacturer specifications](COMP-0012-osram-7528dwp-rear-brake-tail-light.md#known-specifications)
+
 ## Change history
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-13 | Recorded the Ruiandsion removal and OSRAM LEDriving SL `7528DWP` purchase, receipt, installation and symptom-level PASS. Linked the component evaluation and substitution history. | Preserve the earlier Ruiandsion lamp and switch observations alongside the failed instrument illumination check. Record the OSRAM as a proposal with full validation pending. |
 | 2026-09-28 | Updated instrument-cluster LEDs to installed/function-tested status; recorded H4 LED headlight installation and successful low/high-beam functional test; updated four mini LED turn indicators to installed/function-tested status with owner-observed normal flash rate; recorded LED tail/brake lamp installation, tail/running-light operation, and brake-light operation from both front and rear brake switches. | Preserve dated owner installation and functional-test evidence separately from package/listing specifications, which remain Unverified; functional testing does not establish photometric, regulatory, durability, or final acceptance. |
 | 2026-09-17 | Added existing donor O2 / lambda sensor candidate inventory entry with reported `2CR-10`, `270 0101722`, search form `2700101722`, and project-supplied candidate `2CR-8592A-20-00` identifiers. | Preserve acquisition/observation evidence without accepting identity, Yamaha application, DENSO manufacturer identity, sensor technology, heater, pinout, signal type, uaEFI WBO compatibility, or final selection. |
 
