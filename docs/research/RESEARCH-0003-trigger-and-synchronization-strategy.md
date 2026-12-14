@@ -35,6 +35,7 @@ Every source shall be verified against the relevant engine and model variant. Di
 | [Yamaha XJ900S 1998 parts catalogue](https://www.recambios-motos.com/yamaha/pdf/XJ900S%20DIVERSION%201998.pdf) | Yamaha parts-catalogue copy | 2026-08-04 | Adjacent model year only; use to identify questions and supersessions, not to confirm 1997 specification. |
 | [Yamaha XJ900S 1995 ignition catalogue](https://www.bike-parts-yam.com/yamaha-motorcycle/900-MOTO/1995/DIVERSION/XJ900S/IGNITION/50_4974-4974/B39/0/30325) | Dealer catalogue presenting Yamaha parts data | 2026-08-04 | Different year; confirms that an ignition catalogue must be checked, not 1997 pairing or geometry. |
 | Yamaha XJ900S(G) Service Manual, 4KM-28197-20 | Local ChatGPT project reference | 2026-08-04 | Authoritative for the manual-stated XJ900S 4KM1 (1995); not a confirmed exact service manual for the 1997 project motorcycle. Pages referenced below were analysed but are not copied here. |
+| [XJ900S CKP mechanical evidence](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md) | Owner-reported observations, Fusion proxy studies and rotor interface plan | 2026-11-29 | Records November 2026 source availability, evidence status, and the limitations of each study. |
 
 The project baseline records the motorcycle as 1997 XJ900S, 4KM. No specific 1997 parts-catalogue URL supporting a year-specific submodel code is recorded here; that exact submodel code remains Unverified. The 1995 4KM1 manual is authoritative for that variant only; 1997 applicability requires 1997 parts data and direct motorcycle inspection.
 
@@ -55,7 +56,7 @@ The project baseline records the motorcycle as 1997 XJ900S, 4KM. No specific 199
 | TRG-F011 | Pickup electrical specification | 446-545 ohms at 20 C; White/Red and White/Green. | Confirmed | Manual 2-17. | 1997 applicability unverified. |
 | TRG-F012 | Pickup sensor technology | Two-wire coil consistent with passive/VR, not explicitly classified. | Unverified | Manual 2-17. | Documentation or waveform required. |
 | TRG-F013 | Pickup and timing-plate location | Behind timing-plate cover; plate, bolt, pin, and base identified. | Confirmed | Manual 3-19, 4-10/4-68. | 1997 applicability unverified. |
-| TRG-F014 | Trigger geometry | Events, features, index, angle, polarity, amplitude, gap, runout, pulse width, decoder compatibility unknown. | Unverified | Manual illustrations insufficient. | Direct measurement. |
+| TRG-F014 | Trigger geometry | The owner reported original rotor OD and pickup position and size. Installed identity, event geometry, index, angle, actual air gap, runout, waveform and decoder compatibility remain unverified. | Unverified | [CKP mechanical evidence](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#owner-reported-motorcycle-measurements). | Datum-referenced measurements and original pickup characterization. |
 | TRG-F015 | Initial ignition timing | 5 degrees BTDC at 1,000 rpm. | Confirmed | Manual 2-3. | 1997 applicability unverified. |
 | TRG-F016 | Advanced ignition timing | 40 degrees BTDC at 5,000 rpm; electrical advance uses speed/throttle. | Confirmed | Manual 2-3/2-17. | 1997 applicability unverified. |
 | TRG-F017 | Cam-position input | No cam-position sensor, cam-position input, or dedicated sensor provision is shown in the reviewed wiring and camshaft sections for the manual-stated 4KM1. | Confirmed | Manual 7-1/7-4 and 4-72 to 4-78. | Applicability to the 1997 project motorcycle remains Unverified. |
@@ -158,11 +159,38 @@ final implementation remain open.
 | STRAT-01 Original pickup and original timing plate | Retain both original items. | Maximum preservation and reversibility if the signal proves adequate. | Electrical health, geometry, cranking waveform, timing correlation, decoder synchronization, and fixed-timing stability. | Unverified |
 | STRAT-02 Original pickup with replacement trigger wheel | Retain the pickup while replacing or adding the trigger target. | May preserve the sensor and improve reference resolution. | Pickup technology and bandwidth, wheel geometry, air gap, runout, balance, retention, decoder support, and service access. | Proposal |
 | STRAT-03 New Hall-effect sensor with replacement trigger wheel | Add an active sensor and matched ferromagnetic wheel. | May provide speed-independent digital switching if the complete interface is suitable. | Supply, output type, pull-up, target geometry, environment, mounting, runout, fault behavior, input protection, and decoder support. | Proposal |
+| STRAT-03B Axial-window wheel under STRAT-03 | Read ferromagnetic bridges on a windowed plate with the sensing axis directed toward its face. | Offers another packaging arrangement to evaluate for the proposed 36-1 timing concept. | Installed fit, rotor interface and retention, structural and balance evidence, sensor response to the axial target, ECU interface, and decoder behavior. | Proposal |
 | STRAT-04 Original pickup and timing plate plus cam phase | Retain the original crank reference and add phase sensing. | May provide 720-degree identification if original crank resolution is adequate. | All STRAT-01 evidence plus cam correlation, mechanical safety, and decoder support. | Proposal |
 | STRAT-05 Replacement crank reference plus cam phase | Add higher-resolution crank and separate cam targets. | Supports evaluation of the final synchronization target. | Complete mechanical, electrical, firmware, fault, serviceability, and validation evidence. | Proposal |
 
 No strategy is selected. Retaining a connector, using a physically similar
 sensor, or observing an engine start is not component or strategy acceptance.
+
+### Hall implementation studies under STRAT-03
+
+Status: Proposal
+
+Review: Technical Review Required
+
+The radial Bosch Mini-HA-P study is reported to have covered 24 nominal
+combinations using two variants, four wheel diameters and three trial air gaps.
+The sensor geometry was a vendor proxy with unresolved revision matching.
+Motorcycle interference validation remains open. See the derived radii and source
+limits in the [radial study evidence](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#radial-bosch-proxy-study).
+
+STRAT-03B is the separate axial-window candidate. The intended geometric
+36-1 pattern has 36 nominal positions at 10° crank pitch, with 34 ordinary
+windows, one elongated window and 35 remaining ferromagnetic bridge regions.
+The elongated window removes one intervening bridge. The actual magnetic
+sensor response, the electrical edge sequence and the exact decoder's
+interpretation each require separate test evidence. Axial-window sensing
+capability is Unverified for both radial Bosch candidates.
+
+The evaluation order is Ø110, 105, 100, 95, 90 and 85 mm. Variant B is the
+preferred evaluation baseline. Variant C remains an alternative with
+unresolved structural and sensing concerns. The
+[axial-window evidence](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#axial-window-proxy-studies)
+records the modeled geometry, mass properties and limits.
 
 ## Crank trigger-pattern candidates
 
@@ -210,10 +238,10 @@ normal engine rotation and cylinder #1 compression TDC for phase placement.
 
 | Geometric item | Proposed baseline |
 | --- | --- |
-| Crank trigger pattern | 36-1 |
+| Intended crank trigger geometry | 36-1 |
 | Crank tooth pitch | 10.0 degrees crankshaft angle |
 | Crank mechanical datum | Geometric center of the missing tooth position; neither adjacent tooth edge |
-| Missing-tooth geometric center | 90.0 degrees BTDC cylinder #1 |
+| Missing-tooth geometric center | 90.0 degrees before true cylinder #1 compression TDC |
 | Cam phase feature count | One unique phase-identification feature per camshaft revolution |
 | Cam reference edge | 90.0 degrees ATDC cylinder #1, referenced to #1 compression TDC |
 | Equivalent cam reference position | 45.0 degrees camshaft angle after #1 compression TDC |
@@ -221,16 +249,26 @@ normal engine rotation and cylinder #1 compression TDC for phase placement.
 | Opposite feature edge | Unverified; depends on validated feature width |
 | CKP missing-tooth center to CMP reference-edge separation | 180.0 degrees crankshaft angle, from the missing position preceding #1 compression TDC to the cam reference edge following it |
 
-Here, the compression-stroke reference identifies which #1 TDC is used; the
-ATDC edge follows that TDC. The mechanical reference edge is independent of
-whether the feature is a positive tooth, a recessed/missing sector, or another
-mechanically validated single-feature geometry. One feature does not imply
-only one electrical transition. Electrical polarity remains Unverified until
-the selected sensor/target combination is tested. The intended ECU reference
-is a selected logical rising edge, after any configured cam-input inversion;
-neither the entering nor leaving physical edge is assumed to produce it.
-The mechanical missing-tooth center is not a claimed decoder synchronization
-event or firmware offset.
+The proposed 90.0° BTDC mechanical datum is referenced to true cylinder #1
+compression TDC in normal rotation. The crank feature passes the sensing
+position once per crankshaft revolution, so that datum alone cannot identify
+which #1 TDC is on compression. The electrical transition, decoder
+synchronization event and firmware trigger offset each require separate
+evidence.
+
+The proposed cam reference edge follows cylinder #1 compression TDC. The
+mechanical reference applies to a positive tooth, a recessed or missing sector,
+or another mechanically validated single-feature geometry. A single physical
+feature can produce multiple electrical transitions. Electrical polarity
+remains Unverified until the selected sensor/target combination is tested.
+The intended ECU reference is a selected logical rising edge after any
+configured cam-input inversion. Establish which physical edge produces it
+through testing.
+
+For STRAT-03B, the proposed 90.0° BTDC datum applies to the geometric center
+of the missing nominal bridge position before true cylinder #1 compression
+TDC in normal rotation. The 5° elongated-window center in the B/C CAD study
+uses schematic axes. Actual installed crank registration remains Unverified.
 
 The current preferred concept for evaluation is an annular/concentric
 ferromagnetic target with one recessed or missing sector per exhaust-camshaft
@@ -296,14 +334,21 @@ initially. Cam synchronization must not become a hidden Stage 1 dependency.
 The earlier broader first-start options and pattern comparisons above remain
 historical research context; 36-1 is now the proposed CAD/prototype baseline,
 not an accepted final pattern. RESEARCH-0007's original-pickup candidate
-allocation does not establish compatibility with this future geometry.
+allocation remains the MAX9924-conditioned D10/D11 path for the original
+pickup as a passive-VR candidate, with compatibility open under HG-04.
+D12/D13 and the HALL resources remain reserved. Any Hall CKP input reassignment
+is Unverified and requires delivered-hardware and firmware evidence. Stage 1
+validation proceeds under its own gates independently of the future Hall and
+replacement-wheel studies.
 
-Final acceptance requires direct verification of true cylinder #1 TDC, CKP and
-CMP electrical polarity verification, oscilloscope captures during cranking
-and running, confirmation of the actual rusEFI/uaEFI decoder synchronization
-event and its interpretation of the cam reference edge, timing-light comparison
-of commanded and measured ignition timing, and reliable feature-width and
-air-gap operation with the selected Hall sensor. These checks are planned in
+The applicable CKP acceptance checks include direct verification of true
+cylinder #1 TDC, CKP polarity, oscilloscope captures during cranking and running,
+the actual rusEFI/uaEFI decoder synchronization event, and timing-light
+comparison of commanded and measured ignition timing. Each proposed Hall
+sensor/target combination requires reliable sensing over its reviewed
+feature-width and air-gap conditions. Future cam-equipped acceptance also
+requires CMP polarity, correlated captures and verification of the decoder's
+interpretation of the selected cam reference edge. These checks are planned in
 [TEST-PLAN-0002](../testing/TEST-PLAN-0002-trigger-decoder-and-timing-validation.md#proposed-geometric-baseline-validation)
 and remain subject to its execution gates and technical review. No sensor,
 air gap, material specification, mounting dimension, or firmware setting is
@@ -378,7 +423,9 @@ Review: Technical Review Required
 
 ## Decision gates
 
-No gate is passed or accepted by this research record.
+All applicable gates remain OPEN. The November proxies and owner-reported
+dimensions supply planning evidence. Gate closure requires the documented
+physical, electrical, decoder and fault evidence and technical review.
 
 | Gate | Required evidence | Initial state |
 | --- | --- | --- |
@@ -387,13 +434,18 @@ No gate is passed or accepted by this research record.
 | Gate 3 - Cranking signal | Raw waveform, amplitude range, event count and spacing, polarity, noise, missing/false events, cranking voltage/speed, and repeatability. | Blocked pending TEST-PLAN-0001 safety preconditions |
 | Gate 4 - Decoder synchronization | Stable bench replay and passive cranking synchronization using an exactly identified ECU configuration. | Not evaluated |
 | Gate 5 - Fixed-timing stability | Commanded-versus-measured timing and speed-related drift investigation under the later validation plan. | Not evaluated |
-| Gate 6 - Fault behavior | Reviewed crank loss, invalid sequence, cam loss, noise, resynchronization, and shutdown evidence. | Not evaluated |
+| Gate 6 - Fault behavior | **Crank-only Stage 1 (CKP):** Reviewed crank-signal loss, missing or false events, invalid sequence, noise, stop detection, resynchronization, and Level 1 safe shutdown evidence. **Future cam-equipped configurations only (CMP):** Reviewed missing, invalid or lost phase, crank/cam correlation, defined safe response, and phase recovery. Any fallback requires separate validation and technical review. | Not evaluated |
 
 ## Required source research and evidence gaps
 
 Obtain the correct Yamaha service manual, wiring diagram, ignition troubleshooting, timing/valve-timing section, and parts diagrams for crank, generator, pickup, cam, head, and valve cover; then cross-reference OEM part numbers, bulletins, and reliable original-part photographs. Recheck the underlying manual page to resolve the `4JT051`/`J4T051` discrepancy. Consult ECU decoder documentation only after original trigger facts are established.
 
 Gaps: 1997 applicability, coil pairing, pickup geometry/waveform/angle, cam and crank packaging/dimensions/exposure, trigger requirements, synchronization criteria, conditioning, decoder compatibility, degraded-operation policy, fabrication method, and validation procedure.
+
+The [November study provenance record](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#november-study-records-and-gaps)
+identifies outstanding Fusion reports, CSV files and verification evidence.
+Retain the primary study files in the repository as they are recovered and
+reviewed, with provenance recorded separately from derived calculations.
 
 ## Preliminary conclusion
 
@@ -404,11 +456,11 @@ variant. This topology strongly supports wasted-spark operation, but
 applicability and exact coil-to-cylinder wiring shall be verified on the 1997
 project motorcycle before confirmation.
 
-The existing pickup and timing-plate location is the best-evidenced first crank-reference location for physical inspection and waveform characterization. Its geometry, angular resolution, cranking behavior, and EFI suitability remain unverified.
+The existing pickup and timing-plate location is the best-evidenced first crank-reference location for physical inspection and waveform characterization. Its detailed feature geometry, angular resolution, cranking behavior, and EFI suitability remain unverified.
 
 The current research shall compare the original pickup and original timing
-plate, the original pickup with a replacement wheel, a new Hall-effect sensor
-with a replacement wheel, the 24-1, 36-1, and 60-2 candidate patterns, and a
+plate, the original pickup with a replacement wheel, the Hall-effect radial
+and axial-window candidates, the 24-1, 36-1, and 60-2 candidate patterns, and a
 separate one-event-per-cam-revolution phase signal. No trigger strategy,
 pattern, sensor, bracket, ECU, ignition topology, or cam-sensor installation
 location is accepted by this research record.
@@ -420,17 +472,22 @@ location is accepted by this research record.
   SAF-004, SAF-007, SAF-008, and applicable REL, SRV, ARC, and DEV requirements.
 - Related architecture: Level 1; related roadmap stages: Stage 2, Stage 3, and Stage 4.
 - ADR required: Yes. Component evaluation required: Yes, after candidates exist. Bench testing required: Yes. Motorcycle measurements required: Yes.
-- Recommended next action: Execute
+- Next mechanical evidence action is [Step A of the rotor interface plan](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#original-rotor-interface-measurement-plan),
+  with the original rotor installed and its clamp undisturbed, subject to
+  a separately reviewed access and measurement method.
+- Characterize the original pickup under
   [TEST-PLAN-0001](../testing/TEST-PLAN-0001-original-pickup-characterization.md)
-  only after its technical-review and safety preconditions are satisfied.
-  Complete its evidence gates before selecting any trigger component, then use
-  the resulting characterized signal in
+  after its technical-review and safety preconditions are met. Carry the
+  resulting signal evidence into
   [TEST-PLAN-0002](../testing/TEST-PLAN-0002-trigger-decoder-and-timing-validation.md).
+  Complete the applicable evidence gates before selecting any trigger component.
 
 ## Change history
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-14 | Clarified the CKP and CMP fault scopes, mechanical datum, axial-window evidence and source retention. | Preserve the crank-only Stage 1 boundary and distinguish geometry from sensing and decoder validation. |
+| 2026-11-29 | Linked November CKP mechanical evidence and the live Fusion inventory. Added STRAT-03B for axial-window evaluation. | Preserve the owner report, proxy-study results and installed-rotor measurement plan with their evidence limits. |
 | 2026-09-15 | Added traceability to the MT-10 cam/cylinder-identification evidence record. | Preserve donor/reference evidence boundaries for the recessed-sector proposal without accepting a design decision. |
 | 2026-09-11 | Made the cam proposal topology-neutral and recessed-sector-aware; withdrew fixed width and opposite-edge geometry. | Refine the proposal after MT-10 service-manual and marketplace-photo topology review and pinned rusEFI edge-handling review without accepting an implementation. |
 | 2026-09-08 | Added the proposed 36-1 and single-cam-tooth CAD/prototype geometry and validation boundary. | Record the geometric baseline without accepting hardware or changing crank-only Stage 1. |
