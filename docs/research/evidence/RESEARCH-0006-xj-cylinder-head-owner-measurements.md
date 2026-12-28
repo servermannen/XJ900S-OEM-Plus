@@ -6,6 +6,8 @@
 
 **Review: Technical Review Required**
 
+**NOT FOR MANUFACTURE OR ENGINE OPERATION**
+
 ## Source and evidence boundary
 
 Object: owner-reported XJ900S (1997, 4KM) cylinder head. Source: project conversation “Insuggsdesign TPU och aluminium”, particularly owner reports dated 2026-11-14 and the subsequent MT-10 coupling discussion. Original measurement images, tool identity, calibration, repeatability protocol, exact datum, object identification and uncertainty have not been independently reviewed. A later working Page dated 2026-11-29 consolidated the evidence and generated additional engineering proposals; these are not new physical measurements. Retain the source conversation and archive original evidence in the established Google Drive source folder when available; add exact source links or photo identifiers once located. No tolerance is inferred from displayed precision. See [RESEARCH-0006](../RESEARCH-0006-intake-and-throttle-body-interface.md), [MT-10 direct evidence](RESEARCH-0006-mt10-throttle-body-direct-measurements.md) and [COMP-0005](../../components/COMP-0005-2022-mt10-throttle-body-assembly.md).
@@ -40,7 +42,7 @@ Let G be the inner edge gap and O the outside span measured along the same centr
 | P2–P3 latest | (72.40 + 138.03)/2 | 105.215 | 102.00 | +3.215 |
 | P3–P4 | 39.40 + 33.18 | 72.58 | 72.48 | +0.10 |
 
-The repeat changed G2 by +0.20 mm and O by −0.05 mm, hence derived C by +0.075 mm. This is observed repeat difference, not uncertainty or absolute accuracy. Retain 102.00 mm in history; do not average it into the edge-derived estimate. Use 105.2 mm only as a rounded, provisional CAD exploration parameter. Reconcile all direct and derived values at a common datum before release.
+The repeat changed G2 by +0.20 mm and O by −0.05 mm, hence derived C by +0.075 mm. This is observed repeat difference, not uncertainty or absolute accuracy. Retain 102.00 mm in history; do not average it into the edge-derived estimate. The earlier proposal rounded this value to 105.2 mm for CAD exploration. The later recovered checkpoint uses 105.215 mm as a working input. Reconcile all direct and derived values at a common datum before release.
 
 ## Conditional array geometry
 
@@ -66,15 +68,31 @@ These are mathematical coordinates, not physical measurements. Under the assumed
 
 **Status: Proposal**
 
-The owner preferred evaluating a separate adapter spigot with nominal OD 52.00 mm and opening ID 42.80 mm, connected to the MT-10 by a replaceable elastomer coupling. The adapter must receive and retain the throttle-body assembly through a defined mating interface, not merely reproduce the bore opening. This preference is not an accepted production design. The existing CAD opening (42.80 mm, approximate outer rim 48.80 mm) has no verified cylindrical engagement, insertion stop, clamp area or retention. Compare the documented 2022 MT-10 OEM joint design (manual evidence already recorded in RESEARCH-0006) with this hybrid option; keep donor-joint Proposal B distinct.
+The owner previously preferred evaluating a separate adapter spigot with
+nominal OD 52.00 mm and opening ID 42.80 mm, connected to the MT-10 by a
+replaceable elastomer coupling. The study called for a defined mating and
+retention interface. The opening in that CAD study (42.80 mm, approximate
+outer rim 48.80 mm) did not establish cylindrical engagement, an insertion
+stop, clamp area or retention. The 2022 MT-10 OEM joint was the comparison
+for the distinct donor-joint Proposal B, called Concept D. Both concepts
+are historical evidence. Resuming either requires separate owner approval.
+Final architecture remains unaccepted.
 
-Nominal radial wall for an ungrooved concentric 52.00/42.80 mm section = (52.00 − 42.80)/2 = 4.60 mm. If an equivalent 0.95 mm radial groove were proposed in that same section, remaining nominal wall would be 3.65 mm; neither the groove nor residual wall is approved. No axial-locking function is assigned to the groove. Design independent positive retention, clamp engagement, sealing and stops based on verified geometry and technical review.
+Nominal radial wall for an ungrooved concentric 52.00/42.80 mm section = (52.00 − 42.80)/2 = 4.60 mm. If an equivalent 0.95 mm radial groove were proposed in that same section, remaining nominal wall would be 3.65 mm; neither the groove nor residual wall is approved. No axial-locking function is assigned to the groove. The study identified independent positive retention, clamp engagement, sealing and stops as unresolved and subject to verified geometry and technical review.
 
 Existing donor evidence: OD 52.00 mm, ID 42.80 mm, straight length 10.50 mm, groove start 4.50 mm from end face (corrected from 3.00 mm), width 3.00 mm, depth 0.95 mm. Conditional axial lands: 4.50 mm from end face to groove, then 3.00 mm beyond groove (10.50 − 4.50 − 3.00); verify physical tip/root orientation and usable clamp zones. Check any CAD groove-position discrepancy against the corrected measurement; do not confuse width with start position. The approximate 32 mm bearing reference and 8/7/11 mm P2/P3/P4 packaging observations already exist in MT-10 evidence and are not complete design constraints.
 
-## Proposed Fusion parameters (not applied or released)
+## Historical Fusion parameter proposal
 
-| Parameter | Working value (mm) | Evidence boundary |
+The table preserves the November proposal, including its rounded
+105.2 mm central pitch. The saved Fusion v16 correction,
+frozen v18 parameter export and native recovery use 72.80 / 105.215 /
+72.80 mm as the working pitches. The separate legacy 90 / 104 / 90 mm
+values remain in the CAD reference chain. The physical centre-distance
+discrepancy remains open. See the
+[intake CAD history](RESEARCH-0006-intake-cad-history.md).
+
+| Parameter | Historical proposed value (mm) | Evidence boundary |
 | --- | ---: | --- |
 | TB_Port_Pitch | 84.0 | Existing donor direct reading |
 | XJ_Pitch_12 | 72.95 | Conditional calculated |
@@ -86,7 +104,11 @@ Existing donor evidence: OD 52.00 mm, ID 42.80 mm, straight length 10.50 mm, gro
 | XJ_Original_Alu_Bore | 33.8 | Photographic reading, unverified |
 | Adapter_Length / Port_Y / Port_Angle | TBD | Unresolved |
 
-Existing Fusion exploration (revolved donor profile, four bodies, keep-outs, construction mid-plane 126 mm, circles and P2 loft 42.8→33.8 mm) is recorded in donor evidence. Preserve the earlier version; check the 126 mm datum and real head profiles before changing the model. No update to Fusion is asserted here.
+The [MT-10 evidence](RESEARCH-0006-mt10-throttle-body-direct-measurements.md)
+records the earlier Fusion exploration (revolved donor profile, four
+bodies, keep-outs, construction mid-plane at 126 mm, circles and P2 loft
+from 42.8 to 33.8 mm). The earlier Fusion version is historical evidence.
+The 126 mm reference and physical head profiles still require verification.
 
 ## Material candidates and limitations
 
@@ -119,14 +141,31 @@ Gate A: raw readings, dates, identified tools, photos, datums, repeated results 
 
 ### B — CAD
 
-- [ ] Preserve prior Fusion model and parameter history; define X/Y/Z, port numbering and assembly orientation.
-- [ ] Explore 105.2 mm centre pitch and other conditional values only in a working version; update from Gate A before releasing geometry.
-- [ ] Model real head profiles, fastener/seal geometry and four smooth lofts; assess thickness, inter-port clearance, area transitions, effective length and injector targeting.
-- [ ] Model hybrid spigot, insertion, stops, clamps and independent retention; compare OEM joints.
-- [ ] Verify throttle/servo, injector and tool clearance, assembly sequence, tolerance stack and thermal motion.
-- [ ] Prepare reviewable drawings and functional tolerances; review against ADR-0004.
+Use the owner-directed return to earlier XJ-like runners and the retained
+four-runner Shell checkpoint as the scope for CAD review. Keep Concept B
+and Concept D in the historical record. Any resumed concept development
+requires separate owner approval.
 
-Gate B: documented geometry, clearance, retention and sealing review before final machining; technical review required.
+- [ ] Preserve the earlier Fusion models and parameter history. Document
+  the retained checkpoint's X/Y/Z datums, port numbering and orientation.
+- [ ] Check the retained CAD pitch of 72.80 / 105.215 / 72.80 mm against
+  the parameter and sketch readback. Treat it as provisional and reconcile
+  it with Gate A measurements before using it as a physical design basis.
+- [ ] Check that the retained study preserves throttle-body spacings 1–2
+  and 3–4. Keep possible separation of the bank as a proposal.
+- [ ] Assess the retained runners against verified head profiles and
+  fastener and seal data when available. Review wall thickness, inter-port
+  clearance, area transitions, effective length and injector targeting.
+- [ ] Review engagement, stops, clamp access, retention and sealing for
+  the retained study once the relevant geometry is documented.
+- [ ] Verify throttle/servo, injector and tool clearance, assembly
+  sequence, tolerance stack and thermal motion.
+- [ ] Prepare reviewable CAD evidence and identify open functional
+  tolerances for review against ADR-0004.
+
+Gate B: document the CAD geometry, clearance, retention and sealing
+review. Technical review remains required. This gate gives no
+manufacturing approval.
 
 ### C — Unpowered prototype
 
