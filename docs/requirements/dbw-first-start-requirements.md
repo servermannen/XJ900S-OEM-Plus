@@ -6,6 +6,8 @@ Review: Technical Review Required
 Test execution: Not started
 Test result: Not evaluated
 
+**NOT FOR HARNESS RELEASE, POWERED TESTING OR ENGINE OPERATION.**
+
 ## Source and acceptance boundary
 
 Source draft: owner-supplied `DBW-FIRST-START-REQUIREMENTS-DRAFT.md`, received
@@ -36,22 +38,27 @@ claim that those requirements have been implemented or verified.
 
 ## Scope and architecture
 
-This document defines *proposed* acceptance gates for the first engine start using the on-hand 2022 Yamaha MT-10 electronic throttle-body assembly and Tracer 9 electronic accelerator grip, controlled directly by the Level 1 super-uaEFI Rev. B engine-management ECU. Neither donor assembly is accepted as electrically or functionally compatible yet. Level 2 must not have direct or implicit control over throttle, fuel, ignition, or shutdown.
+This document defines *proposed* first-start acceptance gates for the
+on-hand MT-10 throttle-body and Tracer 9 grip candidates under direct Level 1
+Super uaEFI control. Delivered-unit build applicability and both donor
+interfaces remain Unverified. Level 2 must not have direct or implicit
+control over throttle, fuel, ignition, or shutdown. First-start release
+remains closed.
 
 ## Evidence and outstanding uncertainties
 
-- Confirmed: the project ECU reports the super-uaEFI firmware target; PCB marking identifies Rev. B (owner observations). Exact deployed firmware version and calibration baseline must be recorded again before further tests.
 - Reported on hand, not validated for integration: MT-10 2022 throttle body; Tracer 9 accelerator grip.
 - Open: OEM electrical diagrams and donor variants, connector cavity numbering, supply/ground arrangement, APS1/APS2 and TPS1/TPS2 electrical characteristics, polarity, absolute limits, ECU input scaling, throttle motor operating current and driver suitability, spring-rest position, wiring fault behavior, ECU software faults and watchdog response.
 - No pinout, voltages, motor polarity or ECU calibration figures shall be inferred from appearances or other model years.
 
 ### Repository evidence boundaries
 
-- Status: Confirmed only for the recorded owner observations: the delivered
-  board marking and read-only firmware target are documented in
-  [RESEARCH-0007](../research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md).
-  Exact schematic, BOM, build-option and Rev B/Rev C applicability remain
-  Unverified; the target name does not establish driver suitability.
+- Status: Confirmed for the recorded historical observations. The owner
+  reported a marking consistent with `mega-uaEFI 0.3` / Rev B, and the
+  September 14 log records the `super-uaefi` signature and controller-read
+  events. The [evidence companion](../research/evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md)
+  documents their scope. Current firmware, matching INI, calibration, exact
+  schematic, BOM and build-option applicability remain Unverified.
 - Status: Unverified for donor application and integration compatibility:
   [COMP-0004](../components/COMP-0004-2023-2024-tracer9-right-switch-dbw-grip.md)
   records the current project-supplied grip identification `BAP-8291R-10` and

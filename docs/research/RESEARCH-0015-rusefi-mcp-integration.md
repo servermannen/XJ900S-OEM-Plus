@@ -26,7 +26,12 @@ Evaluate an optional host-side diagnostic client under [ADR-0002](../decisions/A
 
 [RESEARCH-0001](RESEARCH-0001-engine-management-platform.md) records the platform evaluation. [RESEARCH-0004](RESEARCH-0004-rusefi-dual-bank-stft.md) covers reviewed fuel-trim software behavior at its own pinned revision. Neither establishes MCP hardware suitability. The Phase A host-tool revision is separate from the [RESEARCH-0007](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md) hardware and pinout revision and from the delivered ECU firmware.
 
-**Status: Unverified.** Exact delivered ECU firmware identity, applicable INI, physical interface, live protocol behavior, calibration and electrical compatibility remain unresolved for this integration. HG-01 through HG-07 remain open, hardware acceptance remains closed, and the [first-start DBW requirements](../requirements/dbw-first-start-requirements.md) remain applicable. Live ECU access, CAN transmission, serial-device connection, firmware flashing, calibration changes, actuator tests, fuel control and ignition operation are outside the pilot scope.
+The [delivered-unit evidence companion](evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md)
+records the September 2026 TunerStudio signature and controller-read events.
+
+**Status: Unverified.** Current installed firmware and applicable INI,
+physical interface, live protocol behavior, calibration, and electrical
+compatibility remain unresolved for this integration. HG-01 through HG-07 remain open, hardware acceptance remains closed, and the [first-start DBW requirements](../requirements/dbw-first-start-requirements.md) remain applicable. Live ECU access, CAN transmission, serial-device connection, firmware flashing, calibration changes, actuator tests, fuel control and ignition operation are outside the pilot scope.
 
 ## Change history
 

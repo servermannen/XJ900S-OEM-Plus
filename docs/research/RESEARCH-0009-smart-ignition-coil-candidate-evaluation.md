@@ -62,7 +62,12 @@ board/revision marking consistent with `mega-uaEFI 0.3` / Rev B, and observed
 optional ignition IGBT positions `Q841`, `Q842`, `Q843`, `Q844`, `Q845`, and
 `Q846` unpopulated. Exact ignition-output electrical characteristics, final
 ignition architecture, and exact coil choice remain unresolved. No proposed
-smart-coil architecture is accepted by this record.
+smart-coil architecture is accepted by this record. The
+[delivered-unit evidence companion](evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md#delivered-unit-observations)
+traces the population observation to the historical reconciliation.
+Original unit-identifying photos and a supplier build or BOM match remain
+outstanding under HG-01. HG-05 still requires delivered-unit output
+characterization, candidate data, and a defined no-spark safe state.
 
 ## Sources
 

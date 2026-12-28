@@ -4,11 +4,13 @@
 feasibility of the purchased rusEFI uaEFI SUPER as the primary Level 1 ECU
 candidate for the proposed XJ900S Stage 1 allocation.
 
-**Document status: Review**
+**Document status: Draft**
 
 **Status: Proposal**
 
 **Review: Technical Review Required**
+
+**NOT FOR HARNESS RELEASE, POWERED TESTING OR ENGINE OPERATION.**
 
 Reason for `Status: Proposal`: upstream Super uaEFI hardware capability and pin
 definitions may be Confirmed individually at the pinned source revisions, but
@@ -107,31 +109,24 @@ Direct component-population observation:
   source/sink capability, polarity, default state, protection details, or
   coil compatibility.
 
-Software/read-only observation:
+### Historical controller and TunerStudio evidence
 
-- A later read-only software session connected sufficiently to inspect the
-  as-delivered state and read calibration pages.
-- Bundle branch observed in the session: `development`.
-- Target: `super-uaefi`.
-- Read firmware signature:
-  `rusEFI master.2026.04.09.super-uaefi.3109453375`.
-- No firmware flash, firmware change, calibration write, or configuration
-  write is established by this record.
+**Status: Confirmed** for the events recorded in the recovered September
+2026 log and command-output excerpts. On 2026-09-14, TunerStudio detected
+`rusEFI master.2026.04.09.super-uaefi.3109453375`. It initially failed to
+parse a truncated cached INI. After host cache removal and restart, it
+parsed the replacement and project INIs, read controller page 1, and
+skipped reads of pages 2 and 3 after matching CRCs. The retained excerpts
+establish those read operations. They establish no flash, burn, or
+calibration write, and technical write prevention remains Unverified.
 
-Software/tooling compatibility observation:
-
-- The read-only inspection path exposed a TunerStudio/INI compatibility issue
-  against the as-delivered ECU.
-- The exact retained parser/error detail is currently absent from the
-  repository evidence reviewed for this reconciliation.
-- This is software/tooling compatibility evidence, not ECU hardware-failure
-  evidence, not proof that the ECU calibration is invalid, and not an
-  accepted reason to alter or flash the ECU.
-
-Remaining open gates include applicable schematic/build-option matching,
-exact ignition-output electrical characteristics, coil selection, dwell,
-current, pinout, safe no-spark behavior, and all other HG-01 through HG-07
-acceptance criteria.
+The September 17 reconciliation records a separate `development` bundle
+context and `super-uaefi` target. The exact bundle and its relationship to the
+responding firmware are Unverified. Current installed firmware, matching
+INI, and calibration are also Unverified. The
+[delivered-unit and firmware evidence companion](evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md)
+records the observed error, host-side resolution, revision boundaries,
+source provenance, and missing originals.
 
 ## 4. Evidence baseline and pinned revisions
 
@@ -170,9 +165,10 @@ override cavity-level YAML or firmware evidence.
 
 The firmware repository's pinned schematic notes describe Super uaEFI
 schematic Rev C, dated 2026-04-29, with 28 pages and a connector/pin mapping
-cross-check. The pinned public hardware document still links a schematic
-identified as Rev B. This is an evidence discrepancy, not proof that one
-revision supersedes or applies to the ordered unit.
+cross-check. The pinned public hardware document links the
+[Rev B schematic PDF](https://github.com/rusefi/rusefi_documentation/blob/a7c3e7116502c70f1a69faae09e204c34fe04b3c/Hardware-files/Hellen/super-uaefi-b-schematic.pdf).
+The PDF was retrieved during reconciliation. The original Rev C PDF remains
+unlocated. Neither source has been matched to the delivered build.
 
 The delivered uaEFI SUPER has since been inspected sufficiently to observe
 visible physical markings consistent with the Super uaEFI / mega-uaEFI
@@ -245,14 +241,22 @@ remains `Status: Unverified`; this record does not accept it or DBW.
 [RESEARCH-0001](RESEARCH-0001-engine-management-platform.md) and
 [RESEARCH-0002](RESEARCH-0002-level-1-io-and-trigger-requirements.md) contain
 historical text that permits cable throttle initially or treats DBW as a
-future option. This record does not rewrite that history. The later project
-direction used here requires DBW in Stage 1 because the MT-10 electronic
-throttle-body assembly is the working integration baseline. A future focused
-update or superseding decision may reconcile those records.
+future option. The [August 26 feasibility record](https://github.com/servermannen/XJ900S-OEM-Plus/commit/d028b4b)
+describes the later Stage 1 direction as accepted and requires DBW because
+the MT-10 electronic throttle-body assembly is the working integration baseline. That recorded
+direction and its status are preserved. **Status: Unverified** for the
+original approval artifact, date, and scope of the Stage 1 direction.
+The [first-start DBW requirements](../requirements/dbw-first-start-requirements.md)
+remain a Proposal. Component, interface, implementation, and first-start
+acceptance require their own evidence and review.
 
 ## 7. Super uaEFI connector architecture
 
-The reviewed connector definition exposes 120 physical cavities:
+The allocation accounts for 120 physical cavities. The pinned YAML defines
+108 unique numbered cavity entries. Eleven omitted cavities are unallocated
+in the project table, and the remaining omission is C32, recorded as
+`CONFLICT` / `DO NOT USE`. C15 is defined in YAML and reserved for
+programming or service.
 
 | Connector | Physical range | Count | Principal reviewed roles |
 | --- | --- | ---: | --- |
@@ -693,13 +697,29 @@ can be satisfied.
 | I/O capacity | PASS | Static physical capacity only. |
 | Physical pin allocation feasibility | PASS | Static cavity assignment only. |
 | Resource-conflict check | PASS except unresolved upstream C32 discrepancy | C32 is excluded from project use. |
-| Hardware acceptance | NOT PASSED | HG-01 through HG-07 and subsequent bench validation remain required. |
+| Hardware acceptance | NOT PASSED | HG-01 through HG-07 and subsequent bench validation remain required. Harness release and first-start release remain closed. |
 
 ## 17. Seven remaining hardware/safety gates
 
 All gates are `Status: OPEN`. Documentation review may establish a starting
 point but cannot pass a gate whose criterion requires physical measurement,
 controlled energization, fault injection, or bench validation.
+
+- **Preparatory evidence:** Recover source files, compare candidate
+  identities, and draft reviewed methods across all seven gates in parallel.
+  Another gate's closure is unnecessary for collecting this evidence.
+- **Controlled test execution:** Requires separate authorization and the
+  reviewed preconditions for the specific test, including the applicable
+  hardware paths, interfaces, loads, isolation, and stop conditions.
+  For example, a standalone APS characterization does not require the
+  whole ECU to pass HG-01. An ECU-connected test using A15 does require
+  evidence for that path and its references. A test involving ETB motion
+  needs verified feedback and safety controls for that setup. Integrated
+  shutdown testing uses the applicable actuator and signal evidence.
+- **Gate closure:** Evaluate independently against the existing pass
+  criterion and retain the result and technical review. A shared
+  prerequisite or combined test does not make two gates prerequisites for
+  closing each other. Integrated release uses all applicable gate evidence.
 
 | Gate | Safety relevance | Current evidence | Missing evidence | Required test/document | Pass criterion | Current result | Next action |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -710,6 +730,32 @@ controlled energization, fault injection, or bench validation.
 | HG-05 — Ignition-driver compatibility | Incorrect dwell/driver selection can damage hardware or create unintended/no spark | B2/B3 exist; upstream outputs are logic/smart-coil by default with optional onboard IGBTs; delivered PCB positions `Q841`, `Q842`, `Q843`, `Q844`, `Q845`, and `Q846` were observed unpopulated | Exact ignition-output voltage/current/source/sink/polarity/default-state behavior; XJ coil primary resistance, inductance, current and dwell; comparison of default logic-level/smart-coil path, external igniter and any documented build options | Retain physical population evidence; collect coil evidence; establish applicable hardware/schematic evidence and/or controlled verification with bench-safe loads before any coil energization | Selected ignition architecture has adequate electrical/thermal margin and a defined no-spark safe state | OPEN | Continue default logic-level/smart-coil output evaluation while retaining external igniter alternatives; do not select or energize a coil until evidence supports it |
 | HG-06 — Injector electrical compatibility | Incorrect driver/load/fuel delivery can cause overheating, leakage or uncontrolled fueling | Four required low-side outputs are statically available | Selected injector identity, impedance, current, flow, pressure, dead time versus voltage, driver/thermal margin, fuse and power architecture | Establish authoritative injector data and a technically reviewed safe-load/driver validation plan before fuel testing | Selected injectors are electrically compatible and have sufficient controlled operating margin | OPEN | Identify injectors and obtain authoritative electrical/fuel data before sizing or energization |
 | HG-07 — Tip-over / fall-event Level 1 safety path | A failed fall path can leave throttle, fuel or ignition active | A6 is statically available as a direct Level 1 input; accepted requirements retain Level 1 shutdown authority | Direct sensor strategy, interface, orientation, threshold, transient behavior, disconnected/short/stuck/frozen behavior, complete shutdown and deliberate restart behavior | Select only a test candidate; define reviewed bench and fault-injection tests covering ETB, injectors, ignition, pump, reset and Level 2 independence | A validated Level 1 fall-event path produces the defined safe state without Level 2 or an unvalidated B5Y module-candidate communication path | OPEN | Develop a dedicated direct-sensor safety requirement and test method; do not grant the B5Y module candidate authority |
+
+### Gate evidence added during reconciliation
+
+- **HG-01:** The pinned Rev B PDF is retained by source and digest. The
+  historical marking and population report and the Rev C extraction have
+  separate provenance. A unit-specific build match and physical A6/A15
+  verification remain outstanding.
+- **HG-02 and HG-03:** The donor references and proposed allocation link
+  to the [first-start DBW requirements](../requirements/dbw-first-start-requirements.md).
+  No powered ETB characterization, candidate sensor sweep, or fault-test
+  result was recovered.
+- **HG-04:** [RESEARCH-0003](RESEARCH-0003-trigger-and-synchronization-strategy.md)
+  and its [mechanical companion](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md)
+  retain CAD studies and partial A0 source review. Step A has not started.
+  [TEST-PLAN-0001](../testing/TEST-PLAN-0001-original-pickup-characterization.md)
+  and [TEST-PLAN-0002](../testing/TEST-PLAN-0002-trigger-decoder-and-timing-validation.md)
+  remain Not started. Installed pickup, conditioned waveform, decoder and
+  fixed-timing evidence are still required.
+- **HG-05 and HG-06:** The upstream outputs and historical population
+  observation establish starting points for driver/load evidence. No
+  project ignition-output margin, coil or injector characterization,
+  or fuel-system result was recovered.
+- **HG-07:** [COMP-0010](../components/COMP-0010-owner-observed-b5y-marked-module-candidate.md)
+  retains a B5Y-marked donor candidate with unverified function and
+  interface. A direct Level 1 fall-input strategy and integrated shutdown
+  evidence are still required.
 
 ## 18. Safe-state proposal
 
@@ -754,6 +800,8 @@ allocation calculation:
   `schematic-notes.md` is an upstream documentation inconsistency.
 - C30/`MM100_IGN7` is the firmware-default main-relay output and
   C31/`MM100_OUT_PWM2` is the firmware-default fuel-pump output.
+  C29 is fuel-relay-capable in YAML, defaults to fan in the pinned source,
+  and remains reserved in this project.
 - The reviewed static allocation has capacity for every proposed Stage 1
   function and no blocking physical conflict other than the unused C32
   documentation discrepancy.
@@ -786,8 +834,9 @@ schematic/BOM/build-option applicability or any Yamaha component interface.
   and coil compatibility remain Unverified.
 - Firmware signature
   `rusEFI master.2026.04.09.super-uaefi.3109453375` and calibration-page reads
-  are recorded as read-only software-session observations; firmware
-  suitability and clean TunerStudio/INI workflow remain Unverified.
+  are historical observations. Current installed firmware, INI and
+  calibration, technical write prevention in the historical environment,
+  and firmware suitability remain Unverified.
 - All Yamaha-side connector identities, pinouts, voltages, currents, transfer
   functions, grounding, protection, polarity and compatibility.
 - ETB current/thermal margin, APS/TPS plausibility, CKP signal compatibility,
@@ -880,7 +929,7 @@ hardware baseline.
 ### Not accepted
 
 Super uaEFI remains the primary Level 1 ECU candidate and is now delivered /
-physically on hand, but final hardware acceptance remains open until HG-01
+physically on hand. Final hardware acceptance remains closed until HG-01
 through HG-07 and subsequent bench validation satisfy their pass criteria. No
 ECU, throttle body, DBW implementation, ignition system, injector, sensor,
 wiring strategy, safe state, firmware suitability, calibration workflow, or
@@ -896,6 +945,7 @@ No ADR is created or superseded.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Reconciled the retained delivered-unit, TunerStudio, and static pinout evidence and linked the updated CKP and DBW records. | Preserve the historical direction and distinguish the firmware identities, controller-read evidence, and prerequisites for the seven unchanged hardware gates. |
 | 2026-08-26 | Created the Super uaEFI Stage 1 static hardware-feasibility and 120-cavity allocation record. | Preserve pinned upstream evidence, proposed project allocation, resource analysis, discrepancies, and remaining hardware/safety gates without accepting hardware. |
 | 2026-09-17 | Reconciled delivered-unit evidence for the purchased Super uaEFI. | Preserve delivered/on-hand status, observed `mega-uaEFI 0.3` / Rev B marking, unpopulated `Q841`-`Q846` IGBT positions, read-only signature/calibration evidence, and open compatibility gates without accepting the ECU or ignition architecture. |
 | 2026-09-17 | Reconciled MAP candidate evidence and separated the MT-10 throttle-body-associated pressure-sensor candidate from the loose `1WS-82380-00-00` candidate. | Preserve ECU-side B26 capability while keeping Yamaha sensor identity, interface, transfer function, calibration, and uaEFI compatibility unverified. |

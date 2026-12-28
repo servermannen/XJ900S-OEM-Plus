@@ -366,6 +366,13 @@ positive identification and a reviewed method exist.
 
 ## Required validation
 
+[HG-03](../research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md#17-seven-remaining-hardwaresafety-gates)
+and [DBW-001, DBW-002 and DBW-006](../requirements/dbw-first-start-requirements.md#proposed-requirements-and-verification)
+track verification of the purchased grip's two APS paths, plausibility, and
+fault behavior. The MTT09DAR reference evidence guides source collection.
+The relationship between the purchased candidate, `BAP-8291R-10`, and the
+historical `B5U-8291R-10` identification remains Unverified.
+
 ### Future direct inspection
 
 - Verify the part number, exact model-year range, market, and variant using an

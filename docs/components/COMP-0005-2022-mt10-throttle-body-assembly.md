@@ -261,7 +261,17 @@ Only after positive terminal identification and an approved method: injector res
 
 ### Functional bench characterization
 
-Only after a dedicated reviewed method exists: servo opening/closing; return behavior after removal of power; mechanical binding; throttle angle versus TPS channel 1 and 2; channel correlation/plausibility; repeatability; hysteresis; and, if needed and safely measurable, servo current during controlled unloaded movement. Stall-current testing is not required at this stage.
+A separately authorized, reviewed bench method must cover servo movement,
+return after power removal, mechanical binding, TPS angle and channel
+correlation, repeatability, and hysteresis. It may include current
+measurement during controlled unloaded movement where safe. Initial
+unloaded characterization does not require a stall test.
+
+For final [HG-02 closure](../research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md#17-seven-remaining-hardwaresafety-gates),
+the current and thermal margin must also cover the stall condition and the
+de-energized behavior must be validated. The donor fuse rating cannot
+establish that margin. Any stall characterization requires a separately
+reviewed method.
 
 ### Injector and fuel data
 
