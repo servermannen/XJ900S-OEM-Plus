@@ -617,6 +617,10 @@ B13/B12/B11/B10 provide four separate injector outputs for the proposed
 semi-sequential Stage 1 configuration. Static output count is sufficient, but
 injector identity, impedance, current, flow, pressure, dead time, power,
 fusing, flyback and thermal compatibility remain Unverified under HG-06.
+The [fuel-system research record](RESEARCH-0016-fuel-system-and-supply.md#level-1-interfaces-faults-and-traceability)
+links donor and delivered injector evidence, the C31 relay command and the
+separate original XJ fuel-pump circuit to the existing Level 1 requirements
+and hardware gates.
 
 B2/B3 provide two ignition commands for the proposed wasted-spark Stage 1
 configuration. The pinned schematic notes state that the outputs are

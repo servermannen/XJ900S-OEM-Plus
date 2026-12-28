@@ -30,6 +30,7 @@
 - [RESEARCH-0006: XJ900S to MT-10 Intake and Throttle-Body Interface](research/RESEARCH-0006-intake-and-throttle-body-interface.md)
 - [RESEARCH-0014: MitCad pilot and installation plan](research/RESEARCH-0014-mitcad-pilot.md)
 - [RESEARCH-0015: rusEFI MCP integration and staged diagnostic pilot](research/RESEARCH-0015-rusefi-mcp-integration.md)
+- [RESEARCH-0016: Fuel system and supply](research/RESEARCH-0016-fuel-system-and-supply.md)
 - [RESEARCH-0007: Super uaEFI Stage 1 hardware feasibility](research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md)
   - [Delivered-unit and firmware evidence](research/evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md)
 - [RESEARCH-0009: Smart ignition coil candidate evaluation](research/RESEARCH-0009-smart-ignition-coil-candidate-evaluation.md)

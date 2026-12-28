@@ -86,7 +86,7 @@ verified; any remaining location not yet captured stays explicitly unresolved.
 | TPS diagnostic displays | Diagnostic code sensor-operation table for TPS signals | 9-77–9-78 |
 | TPS fault diagnostics | P0122, P0123, P0222, P0223, and P2135 diagnostic descriptions | Unresolved; printed reference not yet captured |
 | YCC-T / servo fault diagnostics | P0638 YCC-T/throttle-servo troubleshooting | 9-221–9-222 |
-| Injector fault diagnostics | P0201 through P0204 injector diagnostic descriptions | Unresolved; printed reference not yet captured |
+| Injector fault diagnostics | P0201 through P0204 injector diagnostic descriptions | Printed 9-145, 9-148, 9-151 and 9-154 respectively |
 
 ## Known specifications
 
@@ -112,7 +112,13 @@ The donor direct functional check uses approximately 3 V from two C-size cells a
 
 ## Fuel injectors and fuel rail
 
-The donor system has four individual injector diagnostics, P0201 through P0204. Exact injector part number, flow rate, dead time, spray pattern, connector family, fuel-rail interface, and purchased configuration remain Unverified.
+The donor system has four individual injector diagnostics, P0201 through P0204.
+The [MT-10 fuel evidence](../research/evidence/RESEARCH-0016-mt10-injector-rail-and-pump-evidence.md)
+records the catalogue injector `4C8-13761-00-00`, rail and tank references,
+and the donor pressure and injector resistance service specifications.
+Exact delivered injector identity, load and measured resistance, flow,
+dead time, spray pattern, connector family, rail interface, seals and
+purchased configuration remain Unverified.
 
 ## Throttle-body-associated pressure-sensor candidate
 
@@ -298,6 +304,7 @@ Dates below identify documentation updates, not measurement dates.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Linked the donor rail and injector evidence and recorded diagnostic page references. | Distinguish the catalogued donor parts and service specifications from delivered identity and characteristics. |
 | 2026-09-17 | Added evidence-bound MT-10 throttle-body-associated pressure-sensor candidate section and separated it from the loose `1WS-82380-00-00` candidate. | Preserve recent pressure-sensor discussion without inventing identity, MAP function, pinout, calibration, or compatibility. |
 | 2026-09-15 | Recorded owner direct geometry, explicit groove-position correction, and separate CAD progress with linked RESEARCH-0006 evidence. | Replace resolved dimension gaps while preserving identity, compatibility, and safety-review boundaries. |
 | 2026-08-13 | Created the initial component evaluation from purchase provenance and Yamaha 2022 MT-10 service-manual source extraction. | Record donor-system evidence and explicit uncertainty without physical inspection or test execution. |
