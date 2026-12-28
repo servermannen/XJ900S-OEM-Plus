@@ -10,7 +10,7 @@ GitHub holds the engineering documentation and decisions. Google Drive holds cop
 
 Transfer date: 2026-09-23. All 21 files in the project Sources list were copied (9 manual PDFs, 9 images, 1 unclassified scanned PDF and 2 text files). File names, byte sizes, MIME types and destination folders were checked against Drive metadata after upload.
 
-No CAD exports or separately identified measurement files were present in that Sources list. This inventory does not cover attachments embedded only in individual conversations. The scanned PDF and text files below have not been technically classified. Copying a file does not establish its technical accuracy or applicability to the motorcycle.
+No CAD exports or separately identified measurement files were present in that Sources list. This inventory does not cover attachments embedded only in individual conversations. The scanned PDF has since been identified as the 1997-on XJ900S electrical diagram. The text files remain acquisition labels. Copying a file does not establish its technical accuracy or applicability to the motorcycle.
 
 ## Manuals
 
@@ -45,6 +45,8 @@ No CAD exports or separately identified measurement files were present in that S
 | [https___www.bildelsbasen.se_img-p_1024-a-85-36899018-dee34_Bromshandtag-MC&Snöskoter-Yamaha-MC-(OEM-B90_83912_00).jpg](https://drive.google.com/file/d/1hxZs_YL9RtBt7ZjPTWpBw-1uk3j7TLG_/view?usp=drivesdk) | 17321 |
 
 ## Other source material
+
+The three-page scan is marked `XJ900S 1997-on` and `8•24 Electrical system`. Drive now lists it as `Yamaha-XJ900S-1997-Elschema-3-sidor--Skannat-dokument.pdf`. The table retains the original transfer name. See the [XJ900S fuel-system baseline](../research/evidence/RESEARCH-0016-xj900s-fuel-system-baseline.md#primary-and-secondary-source-register) for its digest, source scope and applicability limits.
 
 [Open folder](https://drive.google.com/drive/folders/1PsFfBgnTCTdolMzgryVNg2jWk5Z-yATR)
 

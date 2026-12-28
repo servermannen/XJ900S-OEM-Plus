@@ -64,7 +64,7 @@ without explicit applicability evidence or direct inspection.
 | Source ID | Source | Type | Availability in repository | Applicability and limitation | Information status | Execution status | Result |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ELEC-SRC-001 | Yamaha XJ900S(G) Service Manual, 4KM-28197-20 | Yamaha service manual | Referenced by existing research; copyrighted pages are not stored in the repository | Manual-stated 1995 4KM1 only; 1997 applicability remains Unverified | Confirmed for source identity and stated scope only | Not applicable | Not applicable |
-| ELEC-SRC-002 | User-provided photographed/scanned schematic, described in the project record as a Haynes schematic | Secondary manual schematic | The source markings visible to the project record are `XJ900S 1997-on`, `8•24`, and `Electrical system`. The scan or photograph itself is not retained in the repository. | Source-stated XJ900S 1997-on only. Edition, ISBN, publication year, complete manual title, market applicability, and exact production-code applicability are Not established. It is not direct evidence that the schematic applies to `XJ900S-01`. | Unverified | Not applicable | Not applicable |
+| ELEC-SRC-002 | User-provided photographed/scanned schematic, described in the project record as a Haynes schematic | Secondary manual schematic | The recovered three-page project scan is marked `XJ900S 1997-on` and `8•24 Electrical system`. Its locator and SHA-256 are in the [XJ900S fuel-system baseline](evidence/RESEARCH-0016-xj900s-fuel-system-baseline.md#primary-and-secondary-source-register). | Source-stated XJ900S 1997-on only. Edition, ISBN, publication year, complete manual title, market applicability, and exact production-code applicability are Not established. It is not direct evidence that the schematic applies to `XJ900S-01`. | Unverified | Not applicable | Not applicable |
 | ELEC-SRC-003 | Project motorcycle inspection | Direct observation | Not performed for this record | Applies only to the identified motorcycle, date, configuration, and observed access points | Unverified | Not started | Not run |
 | ELEC-SRC-004 | Project motorcycle electrical measurements | Direct measurement | Not performed for this record | Requires an approved method, identified instruments, recorded conditions, and retained evidence | Unverified | Not started | Not run |
 
@@ -226,7 +226,7 @@ source-derived interpretation, not to the project motorcycle.
 | SCH-001 | ELB-01 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Pickup coil | White/Red conductor | Original ignition control unit | Unverified | Schematic-derived; polarity not assigned. |
 | SCH-002 | ELB-01 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Pickup coil | Black/Blue conductor | Original ignition control unit | Unverified | Schematic-derived; polarity not assigned. |
 | SCH-003 | ELB-02 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Original ignition control unit | Light Blue conductor visible at unit | External Light Blue path Not recorded | Unverified | Schematic-derived conductor occurrence at unit. The neutral-switch occurrence is recorded separately in SCH-022; complete path continuity and function remain Unverified. |
-| SCH-004 | ELB-02 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Original ignition control unit | Blue/Black conductor visible at unit | External Blue/Black path Not recorded | Unverified | Schematic-derived conductor occurrence at unit. The fuel-pump-relay-to-pump occurrence is recorded separately in SCH-014; complete path continuity and function remain Unverified. |
+| SCH-004 | ELB-02 | ELEC-SRC-002; printed 8•24 | XJ900S 1997-on (source-stated) | Original ignition control unit | Blue/Black conductor visible at unit | External Blue/Black path Not recorded | Unverified | Schematic-derived conductor occurrence at unit. The fuel-pump-relay-to-pump occurrence is recorded separately in SCH-014; complete path continuity and function remain Unverified. |
 | SCH-005 | ELB-02 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Starting circuit cut-off relay/interlock network | Yellow/Black; Black; Yellow; Blue conductors | Original ignition control unit | Unverified | Schematic-derived trace at unit; functions not assigned. |
 | SCH-006 | ELB-03 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Original ignition control unit | Orange conductor | Ignition HT coil | Unverified | Schematic-derived control path; coil/cylinder pairing not assigned. |
 | SCH-007 | ELB-03 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Original ignition control unit | Gray conductor | Other ignition HT coil | Unverified | Schematic-derived control path; coil/cylinder pairing not assigned. |
@@ -234,11 +234,11 @@ source-derived interpretation, not to the project motorcycle.
 | SCH-009 | ELB-04 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | TPS | Yellow conductor | Original ignition control unit | Unverified | Schematic-derived; function not assigned. |
 | SCH-010 | ELB-04 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | TPS | Blue conductor | Original ignition control unit | Unverified | Schematic-derived; function not assigned. |
 | SCH-011 | ELB-04 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | TPS | Black/Blue conductor | Original ignition control unit | Unverified | Schematic-derived; function not assigned. |
-| SCH-012 | ELB-05, ELB-13 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Red/Black supply path | Relay path connection | Fuel-pump relay within relay assembly | Unverified | Schematic-derived; relay terminal not assigned. |
-| SCH-013 | ELB-05, ELB-13 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Fuel-pump relay path | Blue/Red conductor | Original ignition control unit | Unverified | Schematic-derived link; no fuel-pump-current switching inference. |
-| SCH-014 | ELB-05, ELB-06 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Fuel-pump relay path | Blue/Black conductor | Fuel pump | Unverified | Schematic-derived external relay path. |
-| SCH-015 | ELB-05 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Starting circuit cut-off relay/internal relay-assembly logic | Internal relay-assembly connection | Fuel-pump relay path | Unverified | Schematic-derived internal connection; not an external wire or terminal. |
-| SCH-016 | ELB-06 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Fuel pump | Black conductor | Earth/ground | Unverified | Schematic-derived. |
+| SCH-012 | ELB-05, ELB-13 | ELEC-SRC-002; printed 8•24 | XJ900S 1997-on (source-stated) | Red/Black supply path | Relay path connection | Fuel-pump relay within relay assembly | Unverified | Schematic-derived; relay terminal not assigned. |
+| SCH-013 | ELB-05, ELB-13 | ELEC-SRC-002; printed 8•24 | XJ900S 1997-on (source-stated) | Fuel-pump relay path | Blue/Red conductor | Original ignition control unit | Unverified | Schematic-derived link; no fuel-pump-current switching inference. |
+| SCH-014 | ELB-05, ELB-06 | ELEC-SRC-002; printed 8•24 | XJ900S 1997-on (source-stated) | Fuel-pump relay path | Blue/Black conductor | Fuel pump | Unverified | Schematic-derived external relay path. |
+| SCH-015 | ELB-05 | ELEC-SRC-002; printed 8•24 | XJ900S 1997-on (source-stated) | Starting circuit cut-off relay/internal relay-assembly logic | Internal relay-assembly connection | Fuel-pump relay path | Unverified | Schematic-derived internal connection; not an external wire or terminal. |
+| SCH-016 | ELB-06 | ELEC-SRC-002; printed 8•24 | XJ900S 1997-on (source-stated) | Fuel pump | Black conductor | Earth/ground | Unverified | Schematic-derived. |
 | SCH-017 | ELB-07 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Start switch | Black conductor | Starter-request path | Unverified | Schematic-derived; exact logic not assigned. |
 | SCH-018 | ELB-07, ELB-12 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Start switch | Blue/White conductor | Starting circuit cut-off relay/starter-control path | Unverified | Schematic-derived. |
 | SCH-019 | ELB-07, ELB-13 | ELEC-SRC-002; page/figure Not recorded | XJ900S 1997-on (source-stated) | Ignition/starter-relay/original-ignition-control-unit-related supply path | Red/White conductor | Related supply path | Unverified | Schematic-derived; function and terminal detail not assigned. |
@@ -465,10 +465,15 @@ by completion of this worksheet.
    allocation and map signals against candidate rusEFI physical pins and
    electrical capabilities. This does not select a rusEFI ECU.
 
+The [fuel-system research record](RESEARCH-0016-fuel-system-and-supply.md)
+compares the original pump and relay evidence separately from proposed EFI
+control and supply interfaces.
+
 ## Change history
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Linked the recovered 1997-on wiring scan and located the fuel-pump extraction on printed page 8•24. | Restore source provenance while retaining the installed-vehicle evidence boundary. |
 | 2026-08-13 | Consolidated 1995 4KM1 reference evidence, 1997-on schematic extraction, project-motorcycle evidence gaps, and Level 1 interface/evidence requirements. | Create one traceable baseline without claiming new motorcycle measurements, component selection, implementation, or validation. |
 | 2026-08-12 | Replaced the full vehicle identifier with internal test-object identifier `XJ900S-01`. | Keep exact test-object references non-sensitive without changing the recorded model or year. |
 | 2026-08-11 | Created the 1997-on electrical baseline extraction record. | Provide an evidence-classified worksheet for source extraction, direct observation, and later reviewed measurements before EFI reuse decisions. |

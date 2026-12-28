@@ -140,6 +140,12 @@ are separate features.
 
 Mechanical attachment alone is insufficient because injectors are part of the MT-10 throttle-body assembly. Future evaluation shall establish injector centreline, spray direction, distance to the intake-port entry and valve region, whether an adapter introduces a wall or ledge into the spray path, whether lateral or angular runner adaptation changes targeting, and wall-wetting risk. This record does not infer injector spray angle or target location.
 
+The [fuel-system research record](RESEARCH-0016-fuel-system-and-supply.md)
+and its [MT-10 donor companion](evidence/RESEARCH-0016-mt10-injector-rail-and-pump-evidence.md)
+trace the donor injector and rail references. Installed targeting, wall
+wetting, rail envelope and fuel connector and hose service clearance remain
+open intake-interface questions.
+
 ## Airflow transition considerations
 
 Mechanical compatibility is separate from airflow suitability. Future analysis shall consider throttle-bore area; XJ port and joint area; local steps; taper/transition geometry; abrupt contractions or expansions; runner symmetry; effective runner length; and injector interaction. No area ratio is calculated from owner-reported dimensions, and those values are not an accepted design basis.
