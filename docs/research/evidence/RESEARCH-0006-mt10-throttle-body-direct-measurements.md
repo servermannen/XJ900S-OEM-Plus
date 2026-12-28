@@ -6,6 +6,8 @@
 
 **Review: Technical Review Required**
 
+**NOT FOR MANUFACTURE OR ENGINE OPERATION**
+
 ## Object and evidence type
 
 Object: the on-hand four-cylinder throttle-body assembly identified by the owner as a 2022 Yamaha MT-10 assembly, recorded in [COMP-0005](../../components/COMP-0005-2022-mt10-throttle-body-assembly.md).
@@ -17,6 +19,9 @@ Measurement/documentation date for the owner-performed direct MT-10 measurements
 Measuring-tool identities, calibration records, detailed measurement methods, photograph identifiers, uncertainty, and tolerances were not supplied with this evidence. The record preserves the supplied values without inventing that metadata or implying that the full research measurement-method requirements have been met.
 
 ## Measurement table
+
+**Status: Confirmed** for the recorded owner-performed readings on the
+on-hand candidate within the method limitations above.
 
 | Parameter | Direct measured value | Datum / scope |
 | --- | --- | --- |
@@ -55,18 +60,28 @@ These are retained owner direct/CAD packaging observations, not production drawi
 | P3 | Corresponding clearance: approximately 7 mm. |
 | P4 | Outer keep-out observation: approximately 11 mm. |
 
-## CAD state
+## Historical Fusion CAD progress
 
-The owner-reported current Fusion model includes:
+The notes below describe the earlier Fusion study. The linked
+[intake CAD history](RESEARCH-0006-intake-cad-history.md) records the later checkpoint
+and the owner direction to retain the measured within-pair spacing in the
+study. The measured 84.0 mm original pitch and the identical nominal CAD
+input establish different observations. Any physical change to bank
+configuration remains a proposal.
+
+The owner reported the following in the earlier Fusion study:
 
 - A revolved MT-10 port/interface profile and four port bodies.
 - Parameter `TB_Port_Pitch = 84.0 mm`, with centre spacing verified as 84.0 mm in the model.
 - Packaging/keep-out bodies for P2/P3 and P4.
 - An XJ-side construction mid-plane at 126 mm and four XJ-side centres.
-- Construction/profile circles using the current working diameters.
+- Construction/profile circles using the then-current working diameters.
 - An initial P2 loft test from the MT-10 Ø42.8 mm side toward the XJ P2 Ø33.8 mm side.
 
-This is CAD/prototype design progress, not validation. The loft is a geometry exploration only. The 126 mm value is a current CAD construction/reference value; independent physical evidence establishing it as a physical dimension is not supplied. Successful CAD construction does not establish physical fit, airflow quality, injector targeting, sealing, structural adequacy, manufacturability, or acceptance.
+The loft was a CAD geometry exploration. The 126 mm value was a Fusion
+construction reference and remains unverified as a physical dimension.
+These CAD observations establish no physical fit, airflow quality, injector
+targeting, sealing, structural adequacy, manufacturability or acceptance.
 
 ## Unresolved measurements and design work
 
@@ -76,7 +91,11 @@ This is CAD/prototype design progress, not validation. The loft is a geometry ex
 - Total assembly width, complete clearance envelope, airbox-side geometry, and injector position/targeting.
 - Usable clamp zone, final clamp/retention design, sealing strategy, material choice, manufacturing tolerances, and final adapter architecture.
 
-The XJ-side working values remain 39.80 mm carburetor-side ID, 33.80 mm aluminium-section ID, and 53.19 mm carburetor-side OD: owner-reported photographic measurements, Unverified, as classified in [RESEARCH-0006](../RESEARCH-0006-intake-and-throttle-body-interface.md). CAD use does not upgrade their evidence class.
+The XJ-side references were 39.80 mm carburetor-side ID, 33.80 mm
+aluminium-section ID and 53.19 mm carburetor-side OD. These remain
+**Status: Unverified** owner-reported photographic readings as classified in
+[RESEARCH-0006](../RESEARCH-0006-intake-and-throttle-body-interface.md). Their
+use in CAD does not change the evidence classification.
 
 ## Evidence limitations
 

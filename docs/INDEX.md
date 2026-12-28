@@ -26,6 +26,7 @@
 - [COMP-0010: Owner-observed B5Y-marked module candidate](components/COMP-0010-owner-observed-b5y-marked-module-candidate.md)
 - [COMP-0011: Yamaha 1WS-82380-00-00 pressure-sensor candidate](components/COMP-0011-yamaha-1ws-82380-00-00-pressure-sensor-candidate.md)
 - [RESEARCH-0006: XJ900S to MT-10 Intake and Throttle-Body Interface](research/RESEARCH-0006-intake-and-throttle-body-interface.md)
+- [RESEARCH-0014: MitCad pilot and installation plan](research/RESEARCH-0014-mitcad-pilot.md)
 - [RESEARCH-0007: Super uaEFI Stage 1 hardware feasibility](research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md)
 - [RESEARCH-0009: Smart ignition coil candidate evaluation](research/RESEARCH-0009-smart-ignition-coil-candidate-evaluation.md)
 - [1997-on electrical baseline extraction](research/RESEARCH-0005-1997-on-electrical-baseline.md)
