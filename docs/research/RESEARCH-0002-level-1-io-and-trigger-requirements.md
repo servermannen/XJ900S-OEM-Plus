@@ -256,6 +256,15 @@ interface technology and hardware remain proposed and unverified.
 
 ## Throttle strategy
 
+The entries below preserve the original throttle planning baseline and its
+recorded statuses. The later
+[Stage 1 feasibility record](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md#6-stage-1-working-definition)
+describes first-implementation DBW as the accepted development direction and
+records the gap in original approval provenance. Its proposed allocation
+includes redundant APS and TPS pairs and ETB motor control. The
+[first-start DBW requirements](../requirements/dbw-first-start-requirements.md)
+and the hardware and implementation gates still require validation and review.
+
 ### Cable throttle
 
 Cable throttle is accepted as a permitted initial strategy. This does not

@@ -65,8 +65,12 @@ flexible engine-management platform, but the repository does not yet contain
 sufficient evidence to accept a specific rusEFI hardware variant or rusEFI
 itself as the final platform.
 
-No rusEFI capability is treated as confirmed by this record. External evidence
-for the candidate has not yet been gathered in the repository.
+This is the historical platform-evaluation baseline. The later
+[Stage 1 feasibility record](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md#6-stage-1-working-definition)
+documents the on-hand Super uaEFI as a specific candidate, a pinned static
+I/O review, and the recorded first-implementation DBW direction.
+The [first-start DBW requirements](../requirements/dbw-first-start-requirements.md)
+are proposed. Platform and implementation acceptance remain open questions.
 
 ## Accepted Level 1 needs
 
