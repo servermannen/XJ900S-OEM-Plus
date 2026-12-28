@@ -288,7 +288,12 @@ fallbacks. The 22 December MitCad 0.91.0 re-import retained four Shell
 fallbacks. A subsequent P4 trial recovered a native Shell at nominal
 settings, but the original post-join passage cut stopped that restoration.
 See the [migration and recovery chronology](evidence/RESEARCH-0006-intake-cad-history.md#cad-verification-chronology)
-for file identity, model scope and retained evidence.
+for file identity, model scope and retained evidence. The
+[CKP migration companion](evidence/RESEARCH-0003-ckp-mitcad-migration.md)
+records the diameter and B/C imports, which regenerated 6 and 14 active
+features respectively. Both remain PARTIAL. The companion records the
+visible STEP and hidden stored-body evidence and the unresolved Fusion
+revision linkage separately.
 
 **Status: Accepted.** Concept D was archived on 22 December by owner
 instruction and excluded from continued CAD development or incorporation.

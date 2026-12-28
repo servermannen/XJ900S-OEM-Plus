@@ -205,6 +205,19 @@ harness, TCI, or connected motorcycle circuitry.
 Do not drill, grind, weld, or otherwise modify the original timing plate. Do
 not infer dimensions or angles from photographs.
 
+The [December 14 Step A protocol](../research/evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#december-14-a0-source-review-and-step-a-status)
+records partial A0 source verification. Review and release of the applicable
+access and restoration method are still required. Step A remains Not started.
+
+If separately released, retain M01–M07 as the installed static record and
+map individual observations to the applicable existing PCK-GEO records.
+Record radial and axial envelope observations M08–M25 under PCK-GEO-004
+and cover and sealing observations M26–M30 under PCK-GEO-005. Include the
+datum, station, viewing side, raw readings, method, uncertainty and evidence
+reference. An accessible M07 observation covers only the stationary position.
+Full air-gap variation, runout and timing correlation each retain their own
+measurement and review requirements.
+
 ### Phase D - Cranking waveform planning
 
 **Execution status: Blocked**
@@ -602,6 +615,7 @@ evidence supports a trigger and synchronization decision.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Linked the December 14 A0 source review and mapped planned Step A observations to existing records. | Preserve installed-envelope traceability and the separate access and measurement gates. |
 | 2026-08-12 | Clarified PCK-06 recording and the PCK-01 through PCK-09 execution phases. | Separate voltage indication, instrument mode, frequency, conditional RPM derivation, and evidence phases without changing stable IDs or safety gates. |
 | 2026-08-11 | Added the stable PCK-01 through PCK-09 field record and explicit non-validation boundaries. | Provide a systematic empty measurement record without changing blocked execution or accepting EFI compatibility. |
 | 2026-08-06 | Expanded test-object metadata, phased methods, timing correlation, evidence handling, and decision gates. | Prepare complete, blocked characterization evidence before decoder or component selection. |

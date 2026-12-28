@@ -21,6 +21,8 @@
 
 - [Level 1 I/O and trigger requirements](research/RESEARCH-0002-level-1-io-and-trigger-requirements.md)
 - [Trigger and synchronization strategy](research/RESEARCH-0003-trigger-and-synchronization-strategy.md)
+  - [CKP mechanical evidence and Step A](research/evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md)
+  - [CKP MitCad migration evidence](research/evidence/RESEARCH-0003-ckp-mitcad-migration.md)
 - [RESEARCH-0004: rusEFI dual-bank short-term fuel trim](research/RESEARCH-0004-rusefi-dual-bank-stft.md)
 - [COMP-0005: Owner-reported 2022 MT-10 throttle-body assembly](components/COMP-0005-2022-mt10-throttle-body-assembly.md)
 - [COMP-0010: Owner-observed B5Y-marked module candidate](components/COMP-0010-owner-observed-b5y-marked-module-candidate.md)
