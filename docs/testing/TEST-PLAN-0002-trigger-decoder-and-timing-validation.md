@@ -79,12 +79,21 @@ invent tolerances or mark the proposal validated from simulation alone.
 | Proposed geometry to verify | Required verification and evidence |
 | --- | --- |
 | 36-1 crank pattern; 10.0 degrees crank tooth pitch | Inspect and measure the prototype pattern and pitch; retain the CAD revision and physical measurement record. |
-| Mechanical datum at the geometric center of the missing tooth position, 90.0 degrees BTDC #1 | Directly verify true cylinder #1 TDC and identify compression TDC using a reviewed method; measure the missing-position center relative to it. Neither adjacent tooth edge is the datum. |
+| Mechanical datum at the geometric center of the missing tooth or missing nominal bridge position, 90.0 degrees BTDC #1 | Use a reviewed method to verify true cylinder #1 compression TDC. Record the viewing side and normal rotation and measure the missing-position center relative to that TDC. |
 | One unique phase-identification feature per camshaft revolution | Inspect the target and correlate simultaneous CKP/CMP captures and ECU logs across the full 720-degree crank cycle; confirm that no unintended additional cam events are interpreted as phase events. |
 | Cam reference edge at 90.0 degrees crank ATDC #1 compression TDC, equivalent to 45.0 degrees camshaft angle after that TDC | Measure the mechanical reference edge and correlate it with the electrical transition and selected decoder's phase interpretation. |
 | Cam feature angular width: Unverified / TBD | Measure actual feature width and the positions of both physical feature edges relative to #1 compression TDC. Bench-test reliable detection with the selected Hall sensor over reviewed air-gap, cranking-speed, and running-speed conditions; verify under permitted installed conditions. |
 | Opposite feature edge: Unverified; depends on validated feature width | Measure its position and correlate both physical edges with electrical and logical transitions; do not equate mechanical width with electrical pulse width without evidence. |
 | CKP missing-tooth center to CMP reference-edge separation of 180.0 degrees crankshaft angle | Correlate the missing position preceding #1 compression TDC with the cam reference edge following it; retain the angular reference and synchronized captures. |
+
+For the future [STRAT-03B axial-window proposal](../research/evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#axial-window-proxy-studies),
+record the prototype and tested sensor revisions, sensing axis, sampling radius
+and gap. Correlate measured ordinary bridge and elongated-window response to
+the mechanical datum and retain raw transitions, edge count and spacing,
+polarity, the decoder sync event and configured offset. If Variant C is
+evaluated, check for unwanted transitions from its inner reliefs. Identify
+physical sensor and target evidence separately from simulated pattern replay
+in DEC-BENCH-001.
 
 Electrical CKP and CMP polarity remains Unverified. Bench-test the final Hall
 sensor and target to identify which physical feature edge produces the selected
@@ -129,14 +138,16 @@ comparison of commanded versus measured ignition timing. Confirm reliable
 feature-width and air-gap behavior over the reviewed conditions. Phase C
 remains Blocked; these additions do not authorize engine operation.
 
-Level 1 retains engine-critical authority. Stage 1 remains crank-only initially,
-with semi-sequential injection and wasted-spark ignition. Record a separate
-crank-only configuration and verify synchronization with no cam input; future
-cam checks must not become a hidden Stage 1 prerequisite. Cam-dependent
-geometry and decoder evidence is required before accepting the future
-cam-equipped implementation, not before crank-only Stage 1. Final acceptance
-requires measured evidence and technical review; documentation, purchase, or
-an engine start alone accepts no component or trigger implementation.
+Level 1 retains engine-critical authority. The
+[Stage 1 working proposal](../research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md#12-trigger-allocation)
+uses the original pickup and timing plate via the candidate D10/D11 MAX9924
+input path with crank-only synchronization, semi-sequential injection and
+wasted spark. HG-04 remains open. Use the original-pickup waveform evidence
+from TEST-PLAN-0001 in the separately identified Stage 1 replay configuration
+and verify synchronization with no cam input. Apply the 36-1 and Hall checks
+to future replacement configurations and CMP checks to future cam-equipped
+configurations. Each configuration requires measured evidence and technical
+review for acceptance.
 
 ## Tested-configuration record
 
@@ -387,7 +398,12 @@ fault.
 
 All expected safe behaviors in this table are proposals until the exact
 configuration, method, timing, diagnostics, and recovery have been technically
-reviewed and experimentally validated. No cam-loss fallback is assumed.
+reviewed and experimentally validated. Apply the crank cases to Stage 1.
+For future cam-equipped configurations include separately reviewed missing,
+invalid and lost phase, incorrect crank/cam correlation, safe response and
+phase recovery under
+[RESEARCH-0003 Gate 6](../research/RESEARCH-0003-trigger-and-synchronization-strategy.md#decision-gates).
+Any cam-loss fallback requires separate validation and technical review.
 
 ## Measurement and evidence identifiers
 
@@ -467,6 +483,7 @@ suitability, or component acceptance.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Scoped Stage 1 waveform replay, axial sensor evidence and future cam fault checks. | Trace each configuration to the applicable proposal and open validation gates. |
 | 2026-09-11 | Made cam validation topology-neutral and added recessed-sector response, polarity, and phase-event checks. | Follow the MT-10 service-manual and marketplace-photo topology review and pinned rusEFI edge-handling review without fixed feature width, acceptance, or test execution. |
 | 2026-09-08 | Added explicit proposed 36-1 / cam geometry, polarity, decoder-event, waveform, and timing validation. | Define future prototype evidence without accepting a configuration, executing tests, or adding a Stage 1 cam dependency. |
 | 2026-08-06 | Created future trigger-decoder and fixed-timing validation plan. | Define staged evidence and safety gates after original pickup characterization. |

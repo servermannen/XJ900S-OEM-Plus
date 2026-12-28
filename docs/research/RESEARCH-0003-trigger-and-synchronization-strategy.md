@@ -133,12 +133,14 @@ A convenient rotating component is not a valid crank or cam reference until its 
 
 Status: Proposal
 
-The first controlled EFI start may use crankshaft synchronization only,
-wasted-spark ignition, and grouped, batch, or semi-sequential injection. It may
-have no dependency on the cam sensor and shall be limited to a controlled
-operating range with conservative ignition and defined fuel-pump shutdown after
-loss of valid crankshaft rotation. This stage is for development and
-validation; it is not automatically an accepted final road configuration.
+The [Stage 1 working proposal](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md#6-stage-1-working-definition)
+uses the original pickup and timing plate via the candidate D10/D11
+MAX9924 input path for crank-only synchronization, semi-sequential injection
+and wasted-spark ignition. HG-04 remains open. This controlled development
+stage requires a controlled operating range, conservative ignition and defined
+fuel-pump shutdown after loss of valid crankshaft rotation. The first-start
+and hardware gates apply.
+Hall, replacement-wheel and cam-equipped research is independent of Stage 1.
 
 ### Final target for evaluation
 
@@ -443,9 +445,11 @@ Obtain the correct Yamaha service manual, wiring diagram, ignition troubleshooti
 Gaps: 1997 applicability, coil pairing, pickup geometry/waveform/angle, cam and crank packaging/dimensions/exposure, trigger requirements, synchronization criteria, conditioning, decoder compatibility, degraded-operation policy, fabrication method, and validation procedure.
 
 The [November study provenance record](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#november-study-records-and-gaps)
-identifies outstanding Fusion reports, CSV files and verification evidence.
-Retain the primary study files in the repository as they are recovered and
-reviewed, with provenance recorded separately from derived calculations.
+identifies recovered reports, CSVs, verification files, historical Fusion
+archives and the remaining evidence gaps. Keep primary files in private
+evidence storage and record sanitized source references and digests here.
+The [December MitCad evidence](evidence/RESEARCH-0003-ckp-mitcad-migration.md)
+documents separate inputs and two PARTIAL migrations.
 
 ## Preliminary conclusion
 
@@ -472,9 +476,9 @@ location is accepted by this research record.
   SAF-004, SAF-007, SAF-008, and applicable REL, SRV, ARC, and DEV requirements.
 - Related architecture: Level 1; related roadmap stages: Stage 2, Stage 3, and Stage 4.
 - ADR required: Yes. Component evaluation required: Yes, after candidates exist. Bench testing required: Yes. Motorcycle measurements required: Yes.
-- Next mechanical evidence action is [Step A of the rotor interface plan](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#original-rotor-interface-measurement-plan),
-  with the original rotor installed and its clamp undisturbed, subject to
-  a separately reviewed access and measurement method.
+- Resolve the remaining [A0 access and source-review items](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md#december-14-a0-source-review-and-step-a-status)
+  before seeking release for static Step A measurements with the original
+  rotor installed and its clamp undisturbed. Step A is Not started.
 - Characterize the original pickup under
   [TEST-PLAN-0001](../testing/TEST-PLAN-0001-original-pickup-characterization.md)
   after its technical-review and safety preconditions are met. Carry the
@@ -486,6 +490,7 @@ location is accepted by this research record.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Reconciled the recovered CAD, migration and A0 records and aligned the Stage 1 summary with RESEARCH-0007. | Trace the proposed configurations and outstanding verification gates to their evidence. |
 | 2026-12-14 | Clarified the CKP and CMP fault scopes, mechanical datum, axial-window evidence and source retention. | Preserve the crank-only Stage 1 boundary and distinguish geometry from sensing and decoder validation. |
 | 2026-11-29 | Linked November CKP mechanical evidence and the live Fusion inventory. Added STRAT-03B for axial-window evaluation. | Preserve the owner report, proxy-study results and installed-rotor measurement plan with their evidence limits. |
 | 2026-09-15 | Added traceability to the MT-10 cam/cylinder-identification evidence record. | Preserve donor/reference evidence boundaries for the recessed-sector proposal without accepting a design decision. |
