@@ -27,11 +27,13 @@
 - [COMP-0011: Yamaha 1WS-82380-00-00 pressure-sensor candidate](components/COMP-0011-yamaha-1ws-82380-00-00-pressure-sensor-candidate.md)
 - [RESEARCH-0006: XJ900S to MT-10 Intake and Throttle-Body Interface](research/RESEARCH-0006-intake-and-throttle-body-interface.md)
 - [RESEARCH-0014: MitCad pilot and installation plan](research/RESEARCH-0014-mitcad-pilot.md)
+- [RESEARCH-0015: rusEFI MCP integration and staged diagnostic pilot](research/RESEARCH-0015-rusefi-mcp-integration.md)
 - [RESEARCH-0007: Super uaEFI Stage 1 hardware feasibility](research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md)
 - [RESEARCH-0009: Smart ignition coil candidate evaluation](research/RESEARCH-0009-smart-ignition-coil-candidate-evaluation.md)
 - [1997-on electrical baseline extraction](research/RESEARCH-0005-1997-on-electrical-baseline.md)
 - [Original pickup characterization plan](testing/TEST-PLAN-0001-original-pickup-characterization.md)
 - [Trigger decoder and timing validation plan](testing/TEST-PLAN-0002-trigger-decoder-and-timing-validation.md)
+- [TEST-PLAN-0004: Staged rusEFI MCP pilot verification](testing/TEST-PLAN-0004-rusefi-mcp-staged-pilot.md)
 - [ADR-0003: Retain Original Field-Regulated Charging Architecture](decisions/ADR-0003-retain-original-field-regulated-charging-architecture.md)
 
 ## Current lighting and body-control records
