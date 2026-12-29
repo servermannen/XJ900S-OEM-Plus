@@ -4,6 +4,8 @@
 
 **Document status: Draft**
 
+**NOT FOR HARNESS FABRICATION, POWERED TESTING OR ENGINE OPERATION.**
+
 ## Candidate identification
 
 - Component: Front/sub-harness
@@ -12,7 +14,8 @@
 - Supplied part number: `B5U-82509-00`
 - Source: Baboon.eu
 - Purchase date: 2026-08-19
-- Condition: Used
+- Sale condition: Used
+- Current physical condition: Unverified
 - Intended use: Donor/reference harness
 
 ## Evaluation status
@@ -21,34 +24,40 @@
 
 **Review: Technical Review Required**
 
-The component is not accepted. The supplied part number and seller/donor
-identification are acquisition provenance only; neither is authoritative
-Yamaha application evidence.
+Final component acceptance remains open. The exact physical identity,
+connector population, condition, completeness and compatibility remain
+unverified.
 
-## Acquisition provenance
+## Acquisition and delivery provenance
 
-**Status: Confirmed**
+**Status: Confirmed** for purchase. The [Baboon invoice](../references/drive-source-files.md#donor-harness-acquisition-evidence)
+dated 2026-08-19 lists one used 2021–2022 Tracer 9 GT BAP/MTT890 front
+wiring harness under seller stock `000001803649` (`DONOR-EV-INVOICE`).
+`B5U-82509-00` is the project-supplied part identifier.
 
-The owner reports that the project purchased a used harness from Baboon.eu on
-2026-08-19. The seller/donor identification was Yamaha Tracer 9 GT BAP/MTT890,
-with supplied part number `B5U-82509-00`, for donor/reference use.
+**Status: Unverified** for receipt and current condition. Secondary conversation
+history reports delivery on 2026-09-02 with owner photographs of labels and
+components. The original owner photographs, an order-linked delivery record
+and an exact-stock seller gallery were not recovered. The
+[public Baboon `B5U-82509-00` listing](https://www.baboon.eu/en/part/yamaha-tracer-9-gt-2021-2022-bap-mtt890-wiring-harness-front-2021-b5u-82509-00/000001814853)
+shows different stock `000001814853` and serves only as a comparator.
 
-These facts do not establish official Yamaha model/year application, exact
-physical identity, completeness, condition, connector identity, wiring
-function, compatibility, or acceptance.
+## Donor reference and applicability
 
-## Evidence and identity boundaries
+The [2021 BAP1 MTT890D Electrical 1 fiche](https://oem-bike-parts.com/en/parts/yamaha/motor-robogo/700cc-1099cc/tracer-9/mtt890d-tracer-9-gt-bap1-2021/electrical-1)
+lists sub-lead `B5U-82509-00-00` separately from the BAP main harness.
+The [BAP51 Electrical 1 fiche](https://www.partzilla.com/catalog/yamaha/motorcycle/2021/tracer-9-gt-mtt9gtms-bap51/electrical-1)
+shows a different `82509` revision. These catalogue entries establish their
+stated applications. The supplied physical label, exact donor year, market
+and revision remain **Status: Unverified**.
 
-| Topic | Current evidence | Status |
-| --- | --- | --- |
-| Official Yamaha application | No authoritative Yamaha application evidence recorded | Unverified |
-| Physical identity | Not yet inspected or correlated to authoritative documentation | Unverified |
-| Completeness and condition | Used; no documented inspection | Unverified |
-| Connector and cavity mapping | Not recorded | Unverified |
-| Wire/function mapping | Not recorded | Unverified |
-| Electrical compatibility | Not evaluated | Unverified |
-| Functional compatibility | Not evaluated | Unverified |
-| Final acceptance | Not accepted | Unverified |
+The [project manual register](../references/drive-source-files.md#manuals)
+identifies the retained 2024 reference as Yamaha Tracer 9 GT+ `MTT09DAR`,
+`BLG-28197-70-E0`. The exact 2021–2022 BAP/MTT890 service diagram remains a
+source gap. No branch population, connector/cavity map, power or ground
+path, splice, fuse, relay or damage assessment can be assigned to the
+delivered front sub-harness from those references. Compatibility with the
+MT-10 B5Y loom and the COMP-0004 switch/grip candidate remains unverified.
 
 ## Intended use
 
@@ -119,6 +128,7 @@ validation evidence is recorded and reviewed.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Reconciled invoice, delivery history and different-stock comparator and donor references. | Record the evidence scope and keep delivered identity, condition and compatibility open. |
 | 2026-08-19 | Created initial record. | Preserve owner-reported acquisition provenance and explicitly bounded future inspection. |
 
 ## Guidance

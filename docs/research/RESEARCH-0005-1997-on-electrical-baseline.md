@@ -1,8 +1,7 @@
 # RESEARCH-0005: 1997-on electrical baseline extraction
 
-**Purpose:** Provide a traceable worksheet for extracting and recording the
-electrical baseline of the project-recorded 1997 Yamaha XJ900S before any
-decision is made about reusing original pickup or ignition hardware for EFI.
+**Purpose:** Record the original XJ900S electrical baseline, donor harness
+evidence and open protection and interface questions for staged EFI work.
 
 **Document status: Draft**
 
@@ -10,12 +9,13 @@ decision is made about reusing original pickup or ignition hardware for EFI.
 
 **Review: Technical Review Required**
 
+**NOT FOR HARNESS FABRICATION, POWERED TESTING OR ENGINE OPERATION.**
+
 ## Research question
 
-What schematic-derived information, direct observations, and direct
-measurements are required to establish the project motorcycle's electrical,
-ignition, pickup, throttle-position, fuel-pump, starter, and engine-stop or
-interlock baseline without assuming compatibility with a future Level 1 ECU?
+What source evidence and installed-vehicle observations establish the
+project motorcycle's original electrical baseline, and what remains open
+for donor harnesses, electrical protection and Level 1/Level 2 interfaces?
 
 ## Scope
 
@@ -27,6 +27,8 @@ interlock baseline without assuming compatibility with a future Level 1 ECU?
 - Source references, connector and pin identification, observed wiring,
   circuit-path extraction, direct measurements, evidence references, and open
   questions for the project-recorded 1997 motorcycle.
+- Original power distribution, charging, lighting, signaling, instruments and
+  return paths, with donor provenance and project interface gaps.
 - Evidence needed before original pickup or ignition hardware can be evaluated
   for EFI reuse.
 
@@ -63,10 +65,11 @@ without explicit applicability evidence or direct inspection.
 
 | Source ID | Source | Type | Availability in repository | Applicability and limitation | Information status | Execution status | Result |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ELEC-SRC-001 | Yamaha XJ900S(G) Service Manual, 4KM-28197-20 | Yamaha service manual | Referenced by existing research; copyrighted pages are not stored in the repository | Manual-stated 1995 4KM1 only; 1997 applicability remains Unverified | Confirmed for source identity and stated scope only | Not applicable | Not applicable |
+| ELEC-SRC-001 | Yamaha XJ900S(G) Service Manual, 4KM-28197-20 | Yamaha service manual | Referenced by existing research; copyrighted pages are not stored in the repository | Manual-stated 1995 4KM1 only. Printed pp. 2-19, 7-11–7-14 and 7-53–7-54 support the distribution, starter and pump comparisons. 1997 applicability remains Unverified | Confirmed for source identity and stated scope only | Not applicable | Not applicable |
 | ELEC-SRC-002 | User-provided photographed/scanned schematic, described in the project record as a Haynes schematic | Secondary manual schematic | The recovered three-page project scan is marked `XJ900S 1997-on` and `8•24 Electrical system`. Its locator and SHA-256 are in the [XJ900S fuel-system baseline](evidence/RESEARCH-0016-xj900s-fuel-system-baseline.md#primary-and-secondary-source-register). | Source-stated XJ900S 1997-on only. Edition, ISBN, publication year, complete manual title, market applicability, and exact production-code applicability are Not established. It is not direct evidence that the schematic applies to `XJ900S-01`. | Unverified | Not applicable | Not applicable |
 | ELEC-SRC-003 | Project motorcycle inspection | Direct observation | Not performed for this record | Applies only to the identified motorcycle, date, configuration, and observed access points | Unverified | Not started | Not run |
 | ELEC-SRC-004 | Project motorcycle electrical measurements | Direct measurement | Not performed for this record | Requires an approved method, identified instruments, recorded conditions, and retained evidence | Unverified | Not started | Not run |
+| ELEC-SRC-005 | [1997 4KM5 Electrical 1 fiche](https://www.bike-parts-yam.com/yamaha-motorcycle/900-MOTO/1997/DIVERSION/XJ900S/ELECTRICAL-1/50_4985-4985/B47/0/30363) and [1997 XJ900S Electrical 2 fiche](https://kjthomas.com.au/partFinder/fiche/yamaha/1997/xj900s-xj900-diversion/electrical-2) | Yamaha parts listings reproduced by dealers | Online references reviewed 2026-12-28. No immutable digest retained. | Catalogue applications only. Physical configuration on `XJ900S-01` remains Unverified. | Confirmed for listed parts only | Not applicable | Not applicable |
 
 Marketplace listings, forum posts, connector resemblance, and repeated
 unsourced claims may identify research questions. They shall not establish a
@@ -118,16 +121,92 @@ transferred to it.
 | Clutch switch | No 1995 detail is transferred by this row. | Black/Yellow toward starting circuit cut-off relay; Blue/Yellow in ignition-main-switch/diode/sidestand interlock network. | Contact states, voltage, and network relationship not observed. | Do not reduce this circuit to an assumed simple ground switch. |
 | Starting circuit cut-off / interlock | No 1995 detail is transferred by this row. | Blue/White, Blue/Black, Blue, Black/Yellow, broader Blue/Yellow and Light Blue network, and internal diodes. | Not observed or tested. | Schematic-derived topology does not establish relay terminals or a Boolean truth table. |
 
+## Original distribution, lighting and return paths
+
+**Status: Confirmed** for source content. Installed application is
+**Status: Unverified**. The three-page scan is cited as `ELEC-SRC-002`,
+printed 8•24. Its source file and digest are in the
+[drive source register](../references/drive-source-files.md#other-source-material)
+and the [fuel evidence companion](evidence/RESEARCH-0016-xj900s-fuel-system-baseline.md#primary-and-secondary-source-register).
+
+| Area | Source evidence | Installed-vehicle evidence still needed |
+| --- | --- | --- |
+| Battery, ignition switch and fuses | The scan shows the battery branch to the starter-relay power contact and a separate main-fuse feed into vehicle distribution. It shows P/OFF/ON switch contacts and Signal, Clock, Headlight, Ignition and Hazard fuse branches. Yamaha's printed 1995 p. 2-19 gives the 4KM1 fuse schedule. | Main and branch fuse identities and as-installed ratings, supply routing, permanent and switched branches, park/off behavior, protection and capacity. |
+| Starter and relay assembly | The 1995 manual pp. 7-11–7-14 distinguish the starter relay from the cut-off relay. With main and stop switches closed, that manual describes starter permission in neutral or with clutch pulled and sidestand up. The 1997-on scan depicts a separate starter relay and an assembly containing cut-off and pump relays, a resistor and internal diodes. Catalogue references include starter relay `4KM-81940-00` and relay assembly `4KM-81950-00`. | Module markings, exact relay variant, external terminals, internal paths and contact behavior. Retain the recorded pump/stop paths and neutral, clutch and sidestand paths in `SCH-012`–`SCH-030`. The 1995 description establishes starter permission for that reference variant only. Installed running shutdown, polarity and the full state matrix remain open. |
+| Cluster | The scan shows tachometer, fuel meter and low-fuel warning, oil-level warning, neutral, high beam, separate left/right telltales, meter lights and clock. | Cluster connector identity, cavity orientation, sources and loads, returns, tachometer signal characteristics and warning behavior. |
+| Lighting, horn, flasher and hazards | The scan depicts a horn, turn-signal relay, separate hazard relay, front and rear brake switches, tail/brake light and headlight/dimmer/pass paths. | Installed topology, load, protection and flasher connector identity. [Indicator research](RESEARCH-0012-led-turn-indicator-flasher-integration.md) and the [inventory](../components/PURCHASED-ON-HAND-INVENTORY.md) record limited owner observations. [COMP-0012](../components/COMP-0012-osram-7528dwp-rear-brake-tail-light.md#owner-reported-functional-tests) records the symptom and substitution outcomes. The internal backfeed mechanism and complete validation remain open. |
+| Charging and grounds | The scan depicts an alternator and earth symbols at battery, starter and circuit returns. The 1995 manual documents field regulation for 4KM1. [ADR-0003](../decisions/ADR-0003-retain-original-field-regulated-charging-architecture.md) retains the original field-regulated architecture. | Generator, rectifier/regulator and field-path identification, physical bonds and junctions, return routing, voltage drop, capacity and condition. Schematic earth symbols leave the physical routes and shared return behavior open. |
+
+## Donor harness provenance and power evidence gaps
+
+The invoice confirms both purchases. Delivery on 2026-09-02 is owner-reported
+through secondary history. [COMP-0006](../components/COMP-0006-mt10-b5y-main-wiring-harness.md)
+holds the MT-10 invoice-stock-matched seller photo register, including the
+depicted cut conductor ends and the bounded Fuse Box 3 hypothesis.
+[COMP-0007](../components/COMP-0007-tracer9-b5u-front-sub-harness.md) holds
+the separate Tracer front sub-harness provenance and different-stock listing
+boundary. Complete donor architecture and the current condition of each
+purchased loom require separate evidence. The owner's 2026-09-24 direction
+is to inventory the existing B5Y loom before purchasing separate power
+distribution components.
+
+**Status: Unverified.** No project load budget was recovered. Open evidence
+includes:
+
+- Permanent and switched supply paths, main relay and branch sequencing,
+  cranking sag, resets, relay coil/contact loads, cross-feed, and shutdown.
+- ECU, ETB, ignition, injectors, pump, lighting and Level 2 operating and
+  transient demand, including capacity at the terminal, connector and
+  conductor level.
+- Analog/reference returns and power returns for ECU, ETB, starter, charging
+  and lighting. Record bond points, junctions, shared paths, voltage drop and
+  failure effects.
+- Overcurrent, transient, reverse-polarity and brownout protection, unintended
+  energization, backfeed, recovery and service access.
+
+No project fuse rating, conductor size, relay, grounding design or connector
+replacement is selected. Keep the existing safety review and execution
+boundaries for any later evidence production.
+
+## Level 1 and Level 2 interface evidence
+
+The table records proposals and evidence within the accepted authority
+boundary below. The directions are functional and do not assign a vehicle
+terminal, circuit or protocol.
+
+| Interface and proposed direction | Evidence and open boundary |
+| --- | --- |
+| CKP, optional cam, throttle demand and feedback → Level 1 | CKP is mandatory. Cam phase remains a final-target proposal. Purchased APS/TPS pinouts, pull-up or reference paths, scaling, plausibility and faults remain open. See [RESEARCH-0002](RESEARCH-0002-level-1-io-and-trigger-requirements.md), [RESEARCH-0003](RESEARCH-0003-trigger-and-synchronization-strategy.md) and [DBW requirements](../requirements/dbw-first-start-requirements.md). |
+| Key/start/stop, applicable interlocks and valid fall → Level 1. Level 1 → throttle, ignition, injectors and pump | Direct acquisition and output paths are proposals. Source states, conditioning, shutdown, restart and response to invalid signals need evidence. The B5Y-marked module has no established shutdown role. |
+| Body rider controls → original circuits or Level 2. Level 2 → body loads/display | Body functions and instrumentation aggregation are in the permitted Level 2 scope. Original circuit topology and limited lamp observations are recorded. Donor switch routing and Level 2 implementation remain Unverified. |
+| Level 1 state and warnings → instruments or Level 2. Level 1 ↔ Level 2 diagnostics/state when used | RPM, engine state and warning outputs are candidates. CAN or other signaling, direction for each message, validity, timeouts, loss behavior, power independence and warning behavior remain open. [RESEARCH-0015](RESEARCH-0015-rusefi-mcp-integration.md) records offline diagnostic evidence within its own scope. |
+
+[RESEARCH-0007](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md)
+retains the upstream candidate mapping and the proposed Stage 1 allocation.
+C1 key sense, C26 permanent supply, C10 switched H-bridge feed and C30/C31
+main and pump relay commands establish candidate interface questions. The
+120-cavity allocation, C32 quarantine and all seven OPEN hardware gates govern
+that record. This reconciliation adds no allocation or release evidence.
+
 ## Accepted architecture boundary
 
 **Status: Accepted**
 
 Under [ADR-0002](../decisions/ADR-0002-three-level-control-architecture.md),
-Level 1 retains authority over fuel, ignition, engine synchronization,
-fuel-pump safety, engine state, and engine shutdown. Level 2 may handle
-documented non-engine rider inputs or supervisory information, but it shall not
-receive direct fuel or ignition authority or become a hidden dependency for
-basic engine operation. This baseline extraction does not change that boundary.
+Level 1 retains authority over engine state, synchronization, fuel,
+ignition, fuel-pump safety and engine shutdown. Throttle authority belongs
+to Level 1 if a DBW design is separately accepted. Level 2 may handle body
+control or supervision. Level 3 remains optional. Neither Level 2 nor
+Level 3 shall gain direct or implicit authority over fuel, ignition,
+throttle or direct engine operation. Safe Level 1 operation shall remain
+independent of optional controllers, CAN and host diagnostics.
+
+[RESEARCH-0007](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md#historical-traceability)
+preserves the historical record of an accepted Stage 1 direction that calls
+for DBW from the first engine-control implementation. **Status: Unverified**
+for the original approval artifact, date and scope of that direction.
+Component, interface and implementation acceptance still require separate
+evidence and review. First-start release remains closed.
 
 ## Baseline extraction rules
 
@@ -473,6 +552,7 @@ control and supply interfaces.
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-28 | Added source-scoped electrical distribution, donor provenance, return paths and interface gaps. | Reconcile the original and donor electrical evidence within the accepted architecture. |
 | 2026-12-28 | Linked the recovered 1997-on wiring scan and located the fuel-pump extraction on printed page 8•24. | Restore source provenance while retaining the installed-vehicle evidence boundary. |
 | 2026-08-13 | Consolidated 1995 4KM1 reference evidence, 1997-on schematic extraction, project-motorcycle evidence gaps, and Level 1 interface/evidence requirements. | Create one traceable baseline without claiming new motorcycle measurements, component selection, implementation, or validation. |
 | 2026-08-12 | Replaced the full vehicle identifier with internal test-object identifier `XJ900S-01`. | Keep exact test-object references non-sensitive without changing the recorded model or year. |
