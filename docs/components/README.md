@@ -36,13 +36,13 @@ compatible until it has been confirmed.
   from the Yamaha 2022 service manual, while exact physical candidate identity
   and XJ900S/rusEFI compatibility remain under evaluation.
 - [COMP-0006: Owner-reported MT-10 RN781/B5Y main wiring
-  harness](COMP-0006-mt10-b5y-main-wiring-harness.md) — purchased
-  donor/reference candidate; identity, completeness, and compatibility require
-  verification.
+  harness](COMP-0006-mt10-b5y-main-wiring-harness.md) — invoice-confirmed
+  purchase, owner-reported delivery, stock-matched seller images and bounded
+  connector research. Current condition and compatibility remain unverified.
 - [COMP-0007: Owner-reported Tracer 9 GT BAP/MTT890 front/sub
-  harness](COMP-0007-tracer9-b5u-front-sub-harness.md) — purchased
-  donor/reference candidate; identity, completeness, and compatibility require
-  verification.
+  harness](COMP-0007-tracer9-b5u-front-sub-harness.md) — invoice-confirmed
+  purchase and owner-reported delivery. The public listing is a different-stock
+  comparator. Current condition and compatibility remain unverified.
 - [COMP-0008: Owner-reported Yamaha Tracer 900 GT left handlebar
   switch](COMP-0008-tracer-900-gt-left-handlebar-switch.md) — purchased
   candidate; current and historic identifications conflict, and exact Yamaha

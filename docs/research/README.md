@@ -16,7 +16,7 @@ remain labelled `Status: Unverified` until it is confirmed.
   - [CKP mechanical evidence and Step A](evidence/RESEARCH-0003-xj900s-ckp-mechanical-evidence.md)
   - [CKP MitCad migration evidence](evidence/RESEARCH-0003-ckp-mitcad-migration.md)
 - [RESEARCH-0004: rusEFI dual-bank short-term fuel trim](RESEARCH-0004-rusefi-dual-bank-stft.md)
-- [RESEARCH-0005: 1997-on electrical baseline extraction](RESEARCH-0005-1997-on-electrical-baseline.md)
+- [RESEARCH-0005: 1997-on electrical baseline, donor evidence and interface gaps](RESEARCH-0005-1997-on-electrical-baseline.md)
 - [RESEARCH-0006: XJ900S to MT-10 intake and throttle-body interface](RESEARCH-0006-intake-and-throttle-body-interface.md)
 - [RESEARCH-0007: Super uaEFI Stage 1 hardware feasibility](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md)
   - [Delivered-unit and firmware evidence](evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md)
