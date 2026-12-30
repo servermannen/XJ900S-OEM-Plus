@@ -10,11 +10,40 @@
 
 **Review: Technical Review Required**
 
+**NOT FOR ROAD USE OR BRAKE SYSTEM RELEASE.**
+
 ## Purpose and scope
 
 Define staged evidence and safety gates for the candidate front-brake system described in [RESEARCH-0008](../research/RESEARCH-0008-front-brake-system-integration.md): [COMP-0001 master cylinder and lever](../components/COMP-0001-2022-mt07-front-brake-master-cylinder.md), [COMP-0009 caliper pair and associated service parts](../components/COMP-0009-r1-blue-spot-front-brake-calipers.md), actual XJ900S fork/discs/wheel, hoses, banjos, seals and fluid.
 
 No test has been executed. This plan does not authorize road use or establish component, combination, hydraulic-ratio, hose-arrangement or installation acceptance. Reported identities and acquired pads/repair kits retain the evidence classifications in the component records; no new specifications are established here.
+
+## Reconciliation of the as-mounted system
+
+**Status: Confirmed — owner report received 2026-12-30.** The front system
+has already been assembled outside recorded execution of this plan. See
+[BRK-EV-04](../research/evidence/RESEARCH-0008-front-brake-system-evidence.md#brk-ev-04--owner-installation-and-refurbishment-reports).
+The assembly gives no evidence that A–D have passed. Overall execution
+remains **Not started** and the test result remains **Not available**.
+
+- **A:** Identify the actual configuration per side and reconcile installed
+  markings, kit and pad evidence and condition against the sources. Mark
+  missing internal or hidden observations explicitly.
+- **B/C:** Review applicable source data and preliminary criteria. Under a
+  separate reviewed method, obtain the as-mounted mechanical and movement
+  evidence needed for C and complete B from that evidence. Where the
+  existing assembly cannot supply evidence for a dry-fit or clearance
+  check, leave the question open pending a reviewed method.
+- **D:** Reconcile the actual assembly and bleed record with verified
+  hardware, fittings, sealing, fluid and service specifications once A–C
+  pass. Resolve unsubstantiated service steps through a separately
+  reviewed inspection or corrective method before advancing to E.
+
+Any inspection, disassembly or corrective work requires a separately
+reviewed method. These reconciliation steps preserve the progression
+criteria and execution history below. Coordinate combined dynamic
+assessment and final front/rear release evidence with
+[TEST-PLAN-0006](TEST-PLAN-0006-rear-brake-system-validation.md).
 
 ## Gate rules and preparation
 
@@ -157,6 +186,7 @@ Use [test-strategy result classifications](test-strategy.md#test-result-classifi
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-30 | Recorded the already assembled front system and as-mounted reconciliation needs. | Preserve existing gates, execution status and release restrictions. |
 | 2026-09-15 | Created staged front-brake validation plan; no execution or results. | Define evidence gates, safe states and review requirements before dynamic progression. |
 
 ## Navigation

@@ -6,8 +6,10 @@ project.
 **Document status: Draft**
 
 [Purchased / on-hand inventory](PURCHASED-ON-HAND-INVENTORY.md) records
-acquisition and availability only. It is not a compatibility or acceptance
-register.
+acquisition, availability and bounded owner installation observations.
+[Required brake procurement](PURCHASED-ON-HAND-INVENTORY.md#required-brake-procurement)
+tracks outstanding parts. Compatibility and acceptance are evaluated in the
+linked records.
 
 ## Component records
 
@@ -16,8 +18,8 @@ when known, evidence, and compatibility status. Do not list a component as
 compatible until it has been confirmed.
 
 - [COMP-0001: 2022 MT-07 front brake master cylinder and
-  lever](COMP-0001-2022-mt07-front-brake-master-cylinder.md) — acquired
-  candidate; identification and brake-system compatibility remain under
+  lever](COMP-0001-2022-mt07-front-brake-master-cylinder.md) — owner-reported
+  installed. Identification and brake-system compatibility remain under
   evaluation.
 - [COMP-0002: 2022 MT-07 clutch lever and
   perch](COMP-0002-2022-mt07-clutch-lever-perch.md) — acquired candidate; cable
@@ -48,8 +50,8 @@ compatible until it has been confirmed.
   candidate; current and historic identifications conflict, and exact Yamaha
   application, interfaces, compatibility, and acceptance remain unverified.
 - [COMP-0009: Owner-reported Yamaha R1 Blue Spot front brake
-  calipers](COMP-0009-r1-blue-spot-front-brake-calipers.md) — purchased pair;
-  identity, condition, service-part applicability, fitment, hydraulic
+  calipers](COMP-0009-r1-blue-spot-front-brake-calipers.md) — purchase recovered and installation reported by the owner.
+  Installed identity, condition, service-part applicability, fitment, hydraulic
   compatibility, braking suitability, and acceptance remain unverified.
 - [COMP-0010: Owner-observed B5Y-marked module
   candidate](COMP-0010-owner-observed-b5y-marked-module-candidate.md)

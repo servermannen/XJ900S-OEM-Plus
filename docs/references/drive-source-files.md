@@ -122,3 +122,14 @@ by evidence ID and digest in the private evidence store.
 | `SWITCH-EV-RIGHT` | 2026-08-09 invoice. Seller line `000001850961` identifies a 2023–2024 MTT890/B5U right switch. It matches the tag in archive photo `IMG-C3D41733`. The invoice does not establish an OEM part number or electrical interface. | `4cb7643e8092da3bac21966087c5b01a2749b4f0ce148aa62a050c8843feee24` |
 | `SWITCH-EV-OLDER` | 2026-07-24 invoice. Older 2018–2020 Tracer 900 GT stock `000001337504` is sold as a throttle grip and `000001358549` as a right switch, consistent with photos `IMG-10887115` and `IMG-C3085754`. | `2b01c95674f3a6d32437f9f29a36c5456b9b2f0ce26d63860d55beb41b9c1769` |
 | `SWITCH-EV-CREDIT` | 2026-08-11 credit for older stock `000001358549`. The older entries cannot identify the present left or right switch candidates. | `446833b4ae9706c4cb346441f314de731a36e2bfad5f603830ca3c1b0a0f238f` |
+
+
+## Brake acquisition and technical sources
+
+The [brake evidence companion](../research/evidence/RESEARCH-0008-front-brake-system-evidence.md)
+registers recovered brake procurement records, the 2026-12-30 owner reports,
+manuals, fiche and disc research. BRK-EV-01 through BRK-EV-04 identify
+secondary evidence records with scoped digests. BRK-SRC-01 and BRK-SRC-02
+identify the retained 1995 XJ900S and 2021 MT-07 PDF bytes. BRK-SRC-03 and
+BRK-DISC-01 through BRK-DISC-04 identify external references. Purchase
+messages and attachments remain in the private owner archive.
