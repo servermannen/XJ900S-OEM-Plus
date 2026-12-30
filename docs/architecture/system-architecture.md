@@ -169,6 +169,9 @@ requirements.
 - The architecture may use discrete, analog, serial, or vehicle-network
   signals; no protocol is selected here.
 
+See [RESEARCH-0017](../research/RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md) for the recovered body-control,
+instrumentation, warning and cross-level interface evidence.
+
 ## Failure containment and safe-state principles
 
 - Failure domains should be contained where practical. Lighting,

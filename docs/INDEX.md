@@ -33,6 +33,7 @@
 - [RESEARCH-0016: Fuel system and supply](research/RESEARCH-0016-fuel-system-and-supply.md)
 - [RESEARCH-0007: Super uaEFI Stage 1 hardware feasibility](research/RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md)
   - [Delivered-unit and firmware evidence](research/evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md)
+  - [Engine-management sensor evidence](research/evidence/RESEARCH-0007-engine-management-sensor-evidence.md)
 - [RESEARCH-0009: Smart ignition coil candidate evaluation](research/RESEARCH-0009-smart-ignition-coil-candidate-evaluation.md)
 - [1997-on electrical baseline, donor evidence and interface gaps](research/RESEARCH-0005-1997-on-electrical-baseline.md)
 - [Original pickup characterization plan](testing/TEST-PLAN-0001-original-pickup-characterization.md)
@@ -43,6 +44,8 @@
 ## Current lighting and body-control records
 
 - [RESEARCH-0012: XJ900S LED turn-indicator and flasher integration](research/RESEARCH-0012-led-turn-indicator-flasher-integration.md)
+
+- [RESEARCH-0017: Level 2 body control and instrumentation architecture](research/RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md)
 
 ## Current chassis and brake records
 

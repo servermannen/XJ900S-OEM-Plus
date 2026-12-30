@@ -137,6 +137,38 @@ and the [fuel evidence companion](evidence/RESEARCH-0016-xj900s-fuel-system-base
 | Lighting, horn, flasher and hazards | The scan depicts a horn, turn-signal relay, separate hazard relay, front and rear brake switches, tail/brake light and headlight/dimmer/pass paths. | Installed topology, load, protection and flasher connector identity. [Indicator research](RESEARCH-0012-led-turn-indicator-flasher-integration.md) and the [inventory](../components/PURCHASED-ON-HAND-INVENTORY.md) record limited owner observations. [COMP-0012](../components/COMP-0012-osram-7528dwp-rear-brake-tail-light.md#owner-reported-functional-tests) records the symptom and substitution outcomes. The internal backfeed mechanism and complete validation remain open. |
 | Charging and grounds | The scan depicts an alternator and earth symbols at battery, starter and circuit returns. The 1995 manual documents field regulation for 4KM1. [ADR-0003](../decisions/ADR-0003-retain-original-field-regulated-charging-architecture.md) retains the original field-regulated architecture. | Generator, rectifier/regulator and field-path identification, physical bonds and junctions, return routing, voltage drop, capacity and condition. Schematic earth symbols leave the physical routes and shared return behavior open. |
 
+### Instrumentation and legacy warnings
+
+**Status: Confirmed** for source content. The cluster branch in the retained
+1997-on scan (detail on scan page 3) shows the tachometer, fuel meter and
+low-fuel warning, oil-level warning, neutral, high beam, separate turn telltales,
+meter lights and clock. The scan establishes no electrical speed-input path.
+Yamaha's 1995 4KM1 manual documents a front-wheel speedometer gear, meter
+clutch and cable at printed pp. 6-1–6-2, and high-beam/meter-light service
+checks at pp. 7-33–7-34. The installed 1997 speed-drive configuration, cluster
+pinout, signal levels, warning checks and fault behavior remain Unverified.
+
+| Function | Staged evidence to retain and question to resolve |
+| --- | --- |
+| Tachometer and speed | Preserve existing indications where sources remain. Establish the stock tachometer waveform, drive and loading before replacing the ignitor source. Confirm the installed speed drive and parts compatibility with any front-end change. |
+| Fuel indication | The scan shows a sender, meter and low-fuel warning. The 1995 comparator gives 4–10 Ω full and 90–100 Ω empty at 20 °C. Verify the 1997 sender and warning functions separately, including retention with the proposed tank conversion. See [fuel baseline](evidence/RESEARCH-0016-xj900s-fuel-system-baseline.md). |
+| Oil level | Retain the oil-level device and warning as an original-circuit option. Confirm input, warning availability and check behavior. Oil pressure and oil temperature require separate evidence. |
+| Telltales, clock and illumination | Retain independent original functions where practical. Trace neutral's shared interlock path and preserve the original feeds and warning availability. Existing LED and rear-lamp evidence remains limited to the recorded observations. |
+| Engine temperature, engine fault and DBW | These are prospective EFI-era warning functions. Level 1 owns engine validity and fault state. Display/missing-data behavior and any independent indication are open. |
+
+**Status: Confirmed** as a historical owner report restated during the
+2026-12-30 reconciliation. On 2026-12-14, the owner observed the XJ900S
+tachometer indicate 10,000 rpm at ignition-on with the TPS disconnected.
+The original dated message or recording was not recovered in the searched
+local archives, Drive or Outlook. Indicated value and observed conditions
+are the extent of the evidence. **Status: Unverified** for an OEM diagnostic
+interpretation, actual engine speed, the electrical mechanism, timing and
+repeatability. The 2000 XJ900P supplement is a different application and
+does not establish the reported behavior for this motorcycle.
+
+The [Level 2 and instrumentation study](RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md) records staging options,
+warning availability and cross-level interfaces.
+
 ## Donor harness provenance and power evidence gaps
 
 The invoice confirms both purchases. Delivery on 2026-09-02 is owner-reported

@@ -157,6 +157,9 @@ Review: Technical Review Required
 
 This review applies only to safety-influencing Level 2 functions.
 
+[RESEARCH-0017](../research/RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md) records available Level 2 evidence
+and original-circuit retention options for Stages 6 and 7.
+
 ## Stage 7 — Instrumentation and diagnostics
 
 **Objective:** Provide useful rider information, fault visibility, and service

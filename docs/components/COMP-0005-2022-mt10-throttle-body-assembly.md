@@ -154,6 +154,13 @@ appearance, physical fit, or a plausible sensor voltage would not establish
 electrical interchangeability, pressure transfer function, calibration, or
 uaEFI compatibility.
 
+The recovered loose-sensor invoice and tag evidence concern a separate
+seller stock and do not identify the assembly-associated candidate.
+The [sensor evidence companion](../research/evidence/RESEARCH-0007-engine-management-sensor-evidence.md#pressure-candidates)
+keeps the Yamaha donor intake and atmospheric pressure references distinct
+from both physical candidates. The donor atmospheric specification supplies
+no calibration for the candidate associated with this assembly.
+
 ## Donor diagnostics and fault handling
 
 Donor diagnostic information does not establish a project diagnostic implementation, rusEFI compatibility, fault strategy, safe-state behavior, or DBW acceptance.

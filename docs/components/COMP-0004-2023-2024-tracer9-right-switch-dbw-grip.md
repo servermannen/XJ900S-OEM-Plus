@@ -20,7 +20,7 @@ mandatory.
   identification; official Yamaha application not independently verified
 - OEM part number: `BAP-8291R-10` - currently supplied project identification;
   exact Yamaha application and variant not independently verified
-- Historic part-number identification: `B5U-8291R-10` - superseded/conflicting
+- Historic part-number identification: `B5U-8291R-10` - conflicting
   historic project information; exact Yamaha application Unverified
 - Variant identifiers: MTT890/B5U - historic owner-provided donor/source-model
   identification; exact market and variant applicability remain Unverified
@@ -38,8 +38,35 @@ mandatory.
 
 | Source ID | Source | Scope and evidence boundary |
 | --- | --- | --- |
-| COMP-0004-SRC-001 | Owner-reported purchase identification | Acquisition provenance includes current `BAP-8291R-10`, superseded/conflicting historic part-number identification `B5U-8291R-10`, and historic donor/source-model identification MTT890/B5U. It does not confirm Yamaha application, exact model-year range, market, variant, marking, condition, connector, electrical specification, compatibility, or acceptance. |
+| COMP-0004-SRC-001 | Owner-reported purchase identification | Acquisition provenance includes current `BAP-8291R-10`, conflicting historic part-number identification `B5U-8291R-10`, and historic donor/source-model identification MTT890/B5U. It does not confirm Yamaha application, exact model-year range, market, variant, marking, condition, connector, electrical specification, compatibility, or acceptance. |
 | COMP-0004-SRC-002 | *2024 Yamaha Tracer 9 GT+ Service Manual*, BLG-28197-70-E0; model MTT09DAR; first edition May 2023; Yamaha Motor Co., Ltd. | Authoritative Yamaha evidence only for the documented MTT09DAR 2024 Tracer 9 GT+ donor/reference architecture. It does not identify, establish electrical equivalence of, or officially apply to the purchased assembly with currently supplied project identification `BAP-8291R-10`. |
+
+### Recovered 2026-12-30 donor sources
+
+**Status: Confirmed** for the listed document applications. The 2021 Yamaha
+Tracer 9/GT workshop manual `B5U-28197-E0` covers MTT890/MTT890D. Printed
+pp. 9-273–9-276 document two APS diagnostic channels, deviation checking,
+and right-switch assembly replacement in the referenced diagnostics.
+This closes the earlier availability gap for the 2021 donor reference.
+The `BLG-28197-70-E0` GT+ manual remains a separate reference. The March
+2023 BHX2 Malaysia fiche `1YBHX-440E1`, fig. 46 item 19, lists
+`BAP-8291R-10` as the right handle switch. See the [source register](../references/drive-source-files.md#recovered-service-and-catalogue-sources).
+
+The [right-switch procurement evidence](../references/drive-source-files.md#rider-control-acquisition-evidence)
+matches seller stock `000001850961` to a seller-described 2023–2024
+MTT890/B5U right switch. Photo `IMG-C3D41733` shows that tag with the
+assembly (SHA-256 `a2277b83f943a8e734e39537668746c8569a0ea44f89f5e135185650d21bee43`).
+This corroborates seller provenance independently of the OEM fiche.
+
+The August 30 owner correction and the historical MTT890/B5U acquisition
+label establish separate project provenance for `BAP-8291R-10` and
+`B5U-8291R-10`. The catalogued application does not establish Yamaha
+supersession, physical identity or exact year/market of the project assembly.
+No purchased-unit sweep, confirmed contact map, or positively identified mate
+and terminal set was recovered. Complete the
+[connector evidence template](../templates/connector-identification-template.md)
+before transferring any conductor or pin function. For body input staging
+and Level 1 authority, see [RESEARCH-0017](../research/RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md#rider-controls).
 
 ## Intended function
 
@@ -77,7 +104,7 @@ is accepted by this separation.
 - The owner historically identified the source as a 2023-2024 Yamaha Tracer 9,
   MTT890/B5U.
 - The currently supplied project identification is `BAP-8291R-10`.
-- The superseded/conflicting historic project part-number identification is
+- The conflicting historic project part-number identification is
   `B5U-8291R-10`.
 
 These statements confirm only project-reported acquisition provenance. They do
@@ -152,7 +179,7 @@ In the MTT09DAR APS troubleshooting procedure, if the two APS diagnostic checks
 do not pass, Yamaha instructs replacement of the `handlebar switch (right)`.
 This supports only that Yamaha treats the accelerator-position sensor as
 service-integrated with the right-handlebar-switch assembly in this documented
-reference architecture. The purchased B5U assembly has not been physically
+reference architecture. The purchased candidate has not been physically
 verified to have the same construction.
 
 ### Documented APS fail-safe behavior
@@ -216,8 +243,8 @@ safety analysis and accepted design.
 | Historic owner-reported source model and variant | Tracer 9, MTT890/B5U | Not applicable | Owner-provided purchase identification | Confirmed as historic owner-reported provenance; exact Yamaha application Unverified |
 | Owner-reported source model years | 2023-2024 | Year range | Owner-provided purchase identification | Confirmed as owner-reported provenance |
 | Currently supplied project identification | BAP-8291R-10 | Not applicable | Latest approved project identification | Confirmed as project-supplied identification; Yamaha application Unverified |
-| Superseded/conflicting historic part-number identification | B5U-8291R-10 | Not applicable | Historic project information | Confirmed as historic project information; Yamaha application and relationship to current identification Unverified |
-| Exact Yamaha application and variant | Unknown | Not applicable | No authoritative Yamaha parts source recorded | Unverified |
+| Conflicting historic project part-number identification | B5U-8291R-10 | Not applicable | Historic project information | Confirmed as historic project information; Yamaha application and relationship to current identification Unverified |
+| Exact Yamaha application and variant of the purchased assembly | Unknown | Not applicable | BHX2 catalogue confirms an application for the project-supplied number. Purchased-unit OEM identity remains open. | Unverified |
 | Switch functions and contact logic | Unknown | Unknown | No authoritative documentation or documented direct measurement recorded | Unverified |
 | Connector identities and purchased-candidate pinout | Unknown | Unknown | No authoritative documentation or documented direct inspection recorded | Unverified |
 | Purchased-candidate supply voltage, current, and signal levels | Unknown | Unknown | No authoritative documentation or documented direct measurement recorded | Unverified |

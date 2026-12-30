@@ -22,7 +22,7 @@ safety boundaries, and recommendation are mandatory.
 - Seller/source: Baboon marketplace provenance
 - Seller label: `Snelheids Sensor`
 - Seller item/stock ID: `000001631688`
-- Acquisition context: Acquired / on hand; detailed purchase date not recorded
+- Acquisition context: Acquired / on hand; see the recovered seller invoice below
 - Evaluation date: 2026-09-16
 
 ## Evaluation status
@@ -81,15 +81,37 @@ this component satisfies any requirement.
 | Blue terminal inserts in the integrated connector | Physical observation only; terminal family and insert function Unknown |
 | Associated connector/harness wire colours observed left-to-right as red/white, blue/black, blue/white, black/white | Visual order when viewed from the wire-entry side in the project-shown orientation; this is not OEM cavity numbering |
 
-### Seller provenance
+### Initial seller provenance
 
-**Status: Unverified**
+**Status: Unverified** at the initial evaluation. See the recovered evidence below.
 
 | Seller/provenance item | Evidence boundary |
 | --- | --- |
 | Seller/source Baboon | Marketplace provenance only; not authoritative Yamaha evidence |
 | Seller label `Snelheids Sensor` | Seller terminology only; does not establish the Yamaha function of the module |
 | Seller item/stock ID `000001631688` | Seller inventory identifier only; not a Yamaha part number |
+
+### Recovered owner photographs and procurement
+
+**Status: Confirmed** for visible features and the seller purchase line.
+The following original photographs were recovered from the project archive
+on 2026-12-30. [SENSOR-EV-INVOICE](../references/drive-source-files.md#sensor-acquisition-evidence)
+confirms a purchase line for stock `000001631688` with the seller description
+`Snelheids Sensor` and MT-10 RN781 B5Y context. The photo of the tag next to
+the module links that context to the pictured specimen.
+
+| Private photo locator | Visible evidence | SHA-256 |
+| --- | --- | --- |
+| `IMG-09E0F2D0` | `B5Y0`, `B5Y000M33S205A` and mounting holes | `1cee00de1e2f309049d32cf8d20626565769657cad4dad3bd20cd29e909962a6` |
+| `IMG-32017CE8` | Seller stock tag with the pictured module | `b1ddac671b0a6562e116fd2f014c3543d0e40d676f39f6b19607e7e03fa1c37d` |
+| `IMG-25C9CF0E` | Connector face, four positions and blue inserts | `4ed59db066c1ad35b1d3c47404b09c0530fd8f715db4c72436b03b6a04eeca88` |
+| `IMG-56C09DB9` | Mated connector and wire-entry view | `a4520ea077883f1e6b9ea6df1ccf3dc689301acda7d76310d9c5d12a62963dfe` |
+
+Wire colours and their recording orientation remain as described above.
+OEM cavity numbers, terminal system, pin functions, exact identity and
+associated application remain Unverified. Archive filenames are locators.
+The [direct fall path](../research/evidence/RESEARCH-0007-engine-management-sensor-evidence.md#direct-level-1-fall-sensing)
+retains HG-01/HG-07 independently of this module.
 
 ### Unverified identity and function
 
@@ -230,7 +252,7 @@ is not compatibility evidence.
 ### Missing evidence
 
 - Authoritative Yamaha part-number, function, and application evidence.
-- Direct physical measurements and full photographic evidence set.
+- Direct physical measurements and any additional photographs needed to resolve exact identity and connector details.
 - Connector family, exact housings, terminal family, lock design, seal system,
   depinning method, and crimp/terminal replacement data.
 - Verified OEM cavity numbering and orientation.

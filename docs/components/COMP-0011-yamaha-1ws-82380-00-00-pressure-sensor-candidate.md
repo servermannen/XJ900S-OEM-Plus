@@ -17,7 +17,7 @@ recommendation are mandatory.
 - Model year or range: Unknown
 - OEM part number: `1WS-82380-00-00` — project-supplied identifier
 - Variant identifiers: `1WS-82380` short form
-- Source or listing: Not recorded
+- Source or listing: Baboon stock `000001764526` seller provenance recovered in December 2026
 - Acquisition context: Separate loose candidate reported as on hand for spare,
   reference, or test use
 - Evaluation date: 2026-09-17
@@ -75,6 +75,19 @@ this component satisfies any requirement.
 | Short-form identifier | `1WS-82380`; shorthand only |
 | Acquisition/on-hand status | Separate loose pressure-sensor candidate reported as physically on hand |
 | Possible project use | Spare/reference/test candidate only; not selected or accepted |
+
+### Recovered procurement and catalogue evidence
+
+**Status: Confirmed** for the seller purchase line, tag photograph and
+catalogue content. [SENSOR-EV-INVOICE](../references/drive-source-files.md#sensor-acquisition-evidence)
+and archive photo `IMG-E7A52492` record stock `000001764526` as a
+seller-described 2023 MT-07 MAP sensor. The separately recovered MTT850D B1J8
+catalogue lists `1WS-82380-00` pressure sensors in fig. 9 item 10.
+Purchase, seller application and catalogue part applicability are separate
+claims. The [sensor evidence companion](../research/evidence/RESEARCH-0007-engine-management-sensor-evidence.md#pressure-candidates)
+records the photo digest and the unresolved physical OEM identity and
+calibration. Evidence is distinct from the pressure candidate associated with
+the MT-10 throttle-body assembly.
 
 ### Explicitly unresolved identity and application
 

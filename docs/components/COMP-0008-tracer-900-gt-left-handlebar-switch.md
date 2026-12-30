@@ -38,6 +38,29 @@ application, compatibility, acceptance, or validation.
 The exact relationship, if any, between `B1J-83954-11-00` and
 `B5U-83954-01` remains Unverified.
 
+### Recovered 2026-12-30 archive and donor sources
+
+**Status: Confirmed** for the catalogue entries. Yamaha MTT850D B1J8,
+`1UB1J-300E1`, fig. 45 item 12, lists `B1J-83954-00`. MTT890D BHX2
+Malaysia, `1YBHX-440E1`, fig. 46 item 26, lists `B5U-83954-01`.
+These are separate reference applications. The current project-supplied
+`B1J-83954-11-00` and its possible relation to either entry remain Unverified.
+The MTT9K/GTK workshop manual provides reference switch continuity charts
+from printed p. 8-187, with model-specific content. See the
+[source register](../references/drive-source-files.md#recovered-service-and-catalogue-sources).
+
+Archived `IMG-BB409FBA` shows a left-style control face with lighting,
+turn, TCS, RES and SET legends. `IMG-CAB5FEF6` shows an oval connector face
+with six visible positions. A positive specimen-to-part and connector-to-branch
+match remains open. The [rider-control procurement register](../references/drive-source-files.md#rider-control-acquisition-evidence)
+identifies older seller stock photographs as a throttle grip and a right
+switch, so they do not corroborate acquisition of the left candidate.
+
+| Private photo locator | SHA-256 |
+| --- | --- |
+| `IMG-BB409FBA` | `32a27d193ceaa0b2853ac02729fa0072ea7094152e381c04d0b4d7c995660fa1` |
+| `IMG-CAB5FEF6` | `64221c8d04ec057444053ccb8fbaecf8ac45392bf279d74e5f8b45758df1c6d3` |
+
 ## Intended function
 
 The component is relevant to evaluation of non-engine rider-control and HMI
@@ -90,6 +113,11 @@ routing, strain relief, and environmental condition are Unknown. Appearance,
 source-family similarity, clamp fit, or matching dimensions alone would not
 establish physical compatibility with the XJ900S.
 
+The [switchgear study](../research/RESEARCH-0013-handlebar-switchgear-bar-end-integration.md#left-switch-locating-observation)
+preserves an owner-observed approximately 45° misorientation if the locating
+pin uses the existing hole. Final angle, structural implications of any
+locating change, clearances and routing remain open.
+
 ### Electrical and functional compatibility
 
 Connector identity, cavity mapping, pinout, contact matrix, supply requirements,
@@ -100,6 +128,12 @@ switch matrix, CAN architecture, or discrete architecture is claimed.
 Electrical characterization and connector/cavity mapping remain future evidence
 work. The component shall not be energized merely to resolve its identity or by
 assuming similarity to another Yamaha switch.
+
+Use the [connector template](../templates/connector-identification-template.md)
+for exact housings and mates, terminal family/type/size, cavity numbers and
+views, primary and secondary locks, seals, removal method/tool and
+crimp/replacement parts. The candidate switch map and discrete, resistance-ladder
+or network behavior remain Unverified. See [RESEARCH-0017](../research/RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md#rider-controls).
 
 ### Safety suitability
 
@@ -171,7 +205,7 @@ Acquisition and availability do not constitute component acceptance.
 
 ## Traceability
 
-- Related research: None recorded
+- Related research: [RESEARCH-0013](../research/RESEARCH-0013-handlebar-switchgear-bar-end-integration.md) and [RESEARCH-0017](../research/RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md)
 - Related ADRs: [ADR-0002](../decisions/ADR-0002-three-level-control-architecture.md)
 - Related tests: None recorded
 - Roadmap stage: [Stage 2 - requirements and measurement capture](../implementation/roadmap.md#stage-2--requirements-and-measurement-capture)
