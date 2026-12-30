@@ -9,16 +9,15 @@ acceptance, or validation.
 Identification, evidence, compatibility status, safety, and recommendation are
 mandatory.
 
+**NOT FOR ROAD USE OR BRAKE SYSTEM RELEASE.**
+
 ## Candidate identification
 
 - Component: Front brake master-cylinder and lever assembly
 - Manufacturer: Yamaha
-- Source model: MT-07 — owner-provided identification; official Yamaha
-  application not independently verified
-- Model year or range: 2022 — owner-provided identification; official Yamaha
-  application not independently verified
-- OEM part number: 1XB-2580A-00-00 — seller-reported, not independently
-  verified against an official Yamaha parts catalogue
+- Source model: MT-07 — owner-provided identification. A 2022 BATD dealer fiche corroborates the reported catalogue application.
+- Model year or range: 2022 — owner-provided donor year. The physical unit and market remain unverified.
+- OEM part number: 1XB-2580A-00-00 — seller-reported. The 2022 BATD fiche lists `1XB-2580A-00`.
 - Variant identifiers: Unknown
 - Source or listing: Owner-provided purchase identification; original listing
   URL is not currently recorded in the repository
@@ -48,6 +47,16 @@ hydraulic or physical compatibility.
 The owner-provided source-model identification records the project's
 acquisition history. It is not independent Yamaha catalogue verification.
 
+### Owner installation update
+
+**Status: Confirmed — owner report received 2026-12-30.** The MT-07 front
+master cylinder has been installed. Exact installation date, part
+markings, condition, fitting configuration and functional verification
+remain Unverified. The [source comparison](../research/evidence/RESEARCH-0008-front-brake-system-evidence.md#yamaha-and-manufacturer-references)
+preserves the 2022 parts fiche and the 2021 MT07M/MT07MC service manual
+as separate sources. The manual's 15.00 mm bore is a reference value.
+Actual bore and lever geometry require unit-specific evidence.
+
 ## Applicable requirements
 
 - [SYS-003](../requirements/system-requirements.md#sys-003)
@@ -74,7 +83,7 @@ acquisition history. It is not independent Yamaha catalogue verification.
 | Owner-reported source model | MT-07 | Not applicable | Owner-provided identification | Confirmed |
 | Owner-reported source model year | 2022 | Year | Owner-provided identification | Confirmed |
 | Reported OEM part number | 1XB-2580A-00-00 | Not applicable | Seller identification | Unverified |
-| Master-cylinder piston diameter | Unknown | Unknown | No authoritative documentation or documented direct measurement recorded | Unverified |
+| Master-cylinder piston diameter | Unknown | Unknown | 15.00 mm manual reference for 2021 MT07M/MT07MC. No direct measurement of installed unit. | Unverified |
 | Lever dimensions and ratio | Unknown | Unknown | No authoritative documentation or documented direct measurement recorded | Unverified |
 | Handlebar clamp specification | Unknown | Unknown | No authoritative documentation or documented direct measurement recorded | Unverified |
 | Brake-light switch configuration | Unknown | Unknown | No authoritative documentation or documented inspection recorded | Unverified |
@@ -120,8 +129,8 @@ Connector appearance alone is not compatibility evidence.
 
 ### Risks and constraints
 
-- The reported identity and OEM part number lack independent Yamaha catalogue
-  verification.
+- The catalogue application is corroborated. The fitted unit still requires
+  physical identification.
 - Hydraulic compatibility with the Yamaha R1 Blue Spot front brake calipers is
   Unknown.
 - Physical compatibility with the XJ900S, selected switchgear, handlebar,
@@ -164,7 +173,7 @@ Review: Technical Review Required
 
 ## Decision recommendation
 
-**Recommendation: Bench evaluate**
+**Recommendation: Reconcile the as-mounted configuration under TEST-PLAN-0003**
 
 **Rationale:** The acquired assembly can be inspected and measured, but its
 identity, condition, specifications, hydraulic relationship to the intended
@@ -215,6 +224,7 @@ System-level evaluation and staged validation planning are now defined in the li
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-30 | Recorded owner installation report and bounded Yamaha references. | Keep identity, as-mounted interfaces, hydraulic verification and acceptance open. |
 | 2026-09-15 | Linked system-level front-brake research and staged validation plan. | Define integration evaluation and safety gates without changing candidate status. |
 | 2026-08-06 | Created initial component evaluation record. | Record the acquired candidate and unresolved evidence needs without accepting or validating it. |
 

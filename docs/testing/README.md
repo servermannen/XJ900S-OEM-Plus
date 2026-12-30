@@ -18,6 +18,7 @@ validation.
 - [TEST-PLAN-0002: Trigger decoder and timing validation](TEST-PLAN-0002-trigger-decoder-and-timing-validation.md)
 - [TEST-PLAN-0003: Front brake system validation](TEST-PLAN-0003-front-brake-system-validation.md)
 - [TEST-PLAN-0004: Staged rusEFI MCP pilot verification](TEST-PLAN-0004-rusefi-mcp-staged-pilot.md)
+- [TEST-PLAN-0006: Rear brake system validation](TEST-PLAN-0006-rear-brake-system-validation.md)
 
 ## Navigation
 

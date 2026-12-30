@@ -6,6 +6,8 @@ compatibility, braking suitability, acceptance, or validation.
 
 **Document status: Draft**
 
+**NOT FOR ROAD USE OR BRAKE SYSTEM RELEASE.**
+
 ## Candidate identification
 
 - Component: Yamaha OEM front brake-caliper pair - owner/project-reported
@@ -13,10 +15,9 @@ compatibility, braking suitability, acceptance, or validation.
 - Manufacturer: Yamaha - owner/project-reported; physical markings not recorded
 - Source model: R1 - owner/project-reported; exact Yamaha donor application and
   model-year range Unverified
-- Right caliper part number: `5JJ-2580U-00-00` - owner/project-reported
-- Left caliper part number: `5JJ-25880T-00-00` - owner/project-reported
-- Source or listing: Owner-provided purchase information; no retained listing or
-  authoritative Yamaha parts-catalogue evidence is recorded
+- Right caliper part number: `5JJ-2580U-00-00` - repository rendering of seller `5JJ2580U0000`. Yamaha 2000/2001 R1 fiche: `5JJ-2580U-00`.
+- Left caliper part number: `5JJ-25880T-00-00` - repository rendering of seller `5JJ25880T0000`. Yamaha 2000/2001 R1 fiche: `5JJ-2580T-00`. The two left identifiers remain distinct pending physical evidence.
+- Source or listing: Recovered purchase and seller message [BRK-EV-01](../research/evidence/RESEARCH-0008-front-brake-system-evidence.md#brk-ev-01--front-caliper-purchase-and-seller-message). Original photographs and listing remain unrecovered.
 - Evaluation date: 2026-08-30
 
 ## Evaluation status
@@ -31,18 +32,24 @@ compatibility, braking suitability, acceptance, or validation.
 
 Confirmed here applies only to owner/project-reported acquisition provenance.
 
-The project reports the following as purchased and on hand:
+The owner originally reported these purchases. Recovered July 2026 sale and dispatch sources corroborate them:
 
 - One right front brake caliper reported as `5JJ-2580U-00-00`.
 - One left front brake caliper reported as `5JJ-25880T-00-00`.
-- Two brake-caliper repair kits intended for these calipers; exact manufacturer,
-  part numbers, contents, materials, and applicability are Unknown.
-- EBC brake pads intended for these calipers; exact part number, pad compound,
-  dimensions, homologation, and applicability are Unknown.
+- Two `BCF-214` front brake-caliper repair kits. Retailer evidence identifies TourMax. Actual contents, materials and unit-specific applicability remain Unknown.
+- Two EBC `FA252HH` sintered HH sets. Fitted markings, dimensions, approval and fitted applicability remain Unverified.
 
 Purchase, intended association, and physical possession do not independently
 verify identity, kit or pad applicability, component condition, compatibility,
 safety suitability, or acceptance.
+
+### Owner installation update
+
+**Status: Confirmed — owner report received 2026-12-30.** Both Yamaha R1
+Blue Spot front calipers, both acquired rebuild kits and EBC front pads
+have been installed. Exact installation dates, independently verified
+identifiers, kit contents, scope per caliper and functional verification
+remain Unverified. See [BRK-EV-02 and BRK-EV-04](../research/evidence/RESEARCH-0008-front-brake-system-evidence.md#acquisition-and-owner-evidence).
 
 ## Intended function
 
@@ -76,18 +83,18 @@ compatibility and is not a component-selection decision.
 
 | Attribute | Value | Source | Status |
 | --- | --- | --- | --- |
-| Acquisition state | Purchased / on hand | Owner/project report | Confirmed as acquisition provenance |
+| Acquisition and installation | Recovered purchase and dispatch records. Both calipers, both kits and EBC pads reported installed. | BRK-EV-01, BRK-EV-02 and BRK-EV-04 | Confirmed within each source scope |
 | Component type | Yamaha OEM front brake-caliper pair | Owner/project report | Unverified physical identity |
 | Common/project reference | R1 "Blue Spot" | Owner/project report | Confirmed as project terminology; exact donor application Unverified |
 | Reported right part number | `5JJ-2580U-00-00` | Owner/project report | Unverified against physical marking and authoritative Yamaha evidence |
 | Reported left part number | `5JJ-25880T-00-00` | Owner/project report | Unverified against physical marking and authoritative Yamaha evidence |
-| Exact physical identity and donor application | Unknown | No documented inspection or authoritative application evidence retained | Unverified |
+| Exact physical identity and donor application | Unknown | Catalogue references retained. No documented inspection links the installed units to them. | Unverified |
 | External condition | Unknown | No documented inspection retained | Unverified |
 | Internal condition | Unknown | No documented disassembly or test retained | Unverified |
 | Piston and seal condition | Unknown | No documented inspection retained | Unverified |
-| Piston configuration and hydraulic area | Unknown | No authoritative specification or documented measurement retained | Unverified |
-| Repair kits | Two purchased; exact identification and contents Unknown | Owner/project report | Acquisition confirmed; applicability Unverified |
-| EBC pads | Purchased; exact identification and specifications Unknown | Owner/project report | Acquisition confirmed; applicability Unverified |
+| Piston configuration and hydraulic area | Unknown | R1 manual reference retained. No documented measurement of installed units. | Unverified |
+| Repair kits | Two ordered as `BCF-214`. Contents and fitted applicability Unknown. | BRK-EV-02 | Acquisition Confirmed. Applicability Unverified. |
+| EBC pads | Two ordered as `FA252HH` sintered HH. Fitted markings and applicability Unverified. | BRK-EV-02 | Acquisition Confirmed. Applicability Unverified. |
 
 ## Compatibility status
 
@@ -152,7 +159,7 @@ adaptation is defined or accepted.
 
 ## Decision recommendation
 
-**Recommendation: Bench evaluate**
+**Recommendation: Reconcile the as-mounted configuration under TEST-PLAN-0003**
 
 **Rationale:** The pair is purchased and available, but physical identity,
 condition, service-part applicability, fitment, hydraulic compatibility,
@@ -168,8 +175,8 @@ unresolved.
   authoritative Yamaha evidence.
 - Inspect and document external and internal condition, including pistons,
   seals, bores, threads, bleed screws, and sealing faces.
-- Identify both repair kits and the EBC pads exactly before use; record kit
-  contents and pad specifications only from retained evidence.
+- Reconcile both installed kits and the EBC pads with retained purchase,
+  package or physical evidence before advancing the validation gates.
 - Establish mounting, disc, pad-sweep, wheel, fork, hose, banjo, bleed, steering,
   and suspension clearances.
 - Establish caliper piston configuration and complete a documented hydraulic
@@ -193,6 +200,7 @@ System-level evaluation and staged validation planning are now defined in the li
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 2026-12-30 | Reconciled purchase sources and owner installation report. | Retain conflicting left-caliper identifiers and the fitted identity, service-part, safety and acceptance gaps. |
 | 2026-09-15 | Linked system-level front-brake research and staged validation plan. | Define integration evaluation and safety gates without changing candidate status. |
 | 2026-08-30 | Created purchased-candidate record for the reported caliper pair and associated service parts. | Record acquisition while leaving identity, condition, compatibility, braking suitability, acceptance, and validation Unverified. |
 
