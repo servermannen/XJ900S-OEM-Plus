@@ -20,6 +20,7 @@ remain labelled `Status: Unverified` until it is confirmed.
 - [RESEARCH-0006: XJ900S to MT-10 intake and throttle-body interface](RESEARCH-0006-intake-and-throttle-body-interface.md)
 - [RESEARCH-0007: Super uaEFI Stage 1 hardware feasibility](RESEARCH-0007-super-uaefi-stage1-hardware-feasibility.md)
   - [Delivered-unit and firmware evidence](evidence/RESEARCH-0007-delivered-unit-and-firmware-evidence.md)
+  - [Engine-management sensor evidence](evidence/RESEARCH-0007-engine-management-sensor-evidence.md)
 - [RESEARCH-0008: Front brake system integration](RESEARCH-0008-front-brake-system-integration.md)
 - [RESEARCH-0009: Smart ignition coil candidate evaluation](RESEARCH-0009-smart-ignition-coil-candidate-evaluation.md)
 - [RESEARCH-0010: XJ900S front-fork upgrade and pre-installation verification](RESEARCH-0010-front-fork-upgrade-pre-installation-verification.md)
@@ -29,6 +30,7 @@ remain labelled `Status: Unverified` until it is confirmed.
 - [RESEARCH-0014: MitCad pilot and installation plan](RESEARCH-0014-mitcad-pilot.md)
 - [RESEARCH-0015: rusEFI MCP integration and staged diagnostic pilot](RESEARCH-0015-rusefi-mcp-integration.md)
 - [RESEARCH-0016: Fuel system and supply](RESEARCH-0016-fuel-system-and-supply.md)
+- [RESEARCH-0017: Level 2 body control and instrumentation architecture](RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md)
 
 ## Navigation
 

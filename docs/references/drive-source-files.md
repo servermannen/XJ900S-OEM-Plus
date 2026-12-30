@@ -34,7 +34,21 @@ No CAD exports or separately identified measurement files were present in that S
 | --- | --- | --- |
 | `ELEC-SRC-001`, `manualxj900s.pdf` | Yamaha `4KM-28197-20`, manual-stated 1995 4KM1. The project cache, New Volume and Downloads copies matched during reconciliation on 2026-12-28. | `2013016646b61a865bcc0e0bb2fab443abf4755d17741461b9f6f30b8c3717b4` |
 | `COMP-0005-SRC-002`, `756434721-2022-Yamaha-MT10-SP-Workshop-Manual.pdf` | Yamaha 2022 MT-10/MT-10SP, `LIT-11616-35-64` / `B5Y-28197-10`, first edition January 2022. Applies to the stated MT10N/NC and MT10SPN/SPNC models. | `79f659b800732801713e55dd2409fe67e7085332d58436c38a69efefe961ae3b` |
-| `COMP-0004-SRC-002`, `2024 Yamaha Tracer-9-GT-Service-Manual.pdf` | The title page identifies **Tracer 9 GT+** `MTT09DAR`, `BLG-28197-70-E0`, first edition May 2023. The transfer name is retained above. The exact 2021–2022 GT BAP/MTT890 donor service diagram remains a source gap. | `8eb6ec989edaeb0d0a6d58a20f180ce9db0ae15f9a8941d50c07711a1e695aa3` |
+| `COMP-0004-SRC-002`, `2024 Yamaha Tracer-9-GT-Service-Manual.pdf` | The title page identifies **Tracer 9 GT+** `MTT09DAR`, `BLG-28197-70-E0`, first edition May 2023. The transfer name is retained above. The recovered 2021 MTT890/MTT890D manual is listed separately below. | `8eb6ec989edaeb0d0a6d58a20f180ce9db0ae15f9a8941d50c07711a1e695aa3` |
+
+### Recovered service and catalogue sources
+
+These existing project Drive files were reviewed on 2026-12-30. Catalogue
+entries establish application within the stated edition and market. Donor
+service descriptions apply to their own documented models.
+
+| Source | Edition and applicability | SHA-256 |
+| --- | --- | --- |
+| [2021 Tracer 9 / Tracer 9 GT service manual](https://drive.google.com/file/d/1JO5rXUBUcJuAe8vb2nNEu8HAYEt8h0fc/view) | Yamaha `B5U-28197-E0`, MTT890/MTT890D, first edition February 2021. APS troubleshooting at printed pp. 9-273–9-276. Exact applicability to the on-hand right switch remains Unverified. | `cd2d7c9e9ae3a6101b20fa4e9f8aa9cbe31539ec93e9478da6f7323db580a2ce` |
+| [Tracer 900 GT service manual, original transfer filename contains 2020](https://drive.google.com/file/d/1yQcGfuKX7YLyXWGHly7nw0mKwYn_fhM1/view) | Yamaha MTT9K/MTT9KC/MTT9GTK/MTT9GTKC, first edition April 2018, ©2019. Switch continuity figures start at printed p. 8-187. These are model-specific comparators for the left-switch study. | `5cb517fb072ceb78535d82f1e6ec4a4747ee55a612ee4902a04a2ed5ccb1868a` |
+| [MTT850D B1J8 parts catalogue](https://drive.google.com/file/d/1n82O0VELKlJPiNJwEHMObNFpeDy1R6y8/view) | Yamaha `1UB1J-300E1`, Europe/South Africa, first edition November 2018. Fig. 9 item 10 lists `1WS-82380-00`. Fig. 45 item 12 lists `B1J-83954-00`. | `ab42e71321b47c2d2408dbe930376dc12f1435ee2a11a02abb92952d7bae41f9` |
+| [MTT890D BHX2 parts catalogue](https://drive.google.com/file/d/1jucVCordIVPN2DkE9_u6PjON2vVB0qHa/view) | Yamaha `1YBHX-440E1`, Malaysia, first edition March 2023. Fig. 46 items 19 and 26 list `BAP-8291R-10` and `B5U-83954-01`, respectively. | `c81607cff89a5bd9f3dc2a79c03be50865bdfd13981c372f5e64cb290b740a37` |
+| [2000 XJ900P supplemental service manual](https://drive.google.com/file/d/1vA4botS9wHZouLPOg3ZQiPhTDhM07oiL/view) | Different model reference screened when checking the December 14 historical tachometer observation. Applicability to the project 1997 XJ900S remains Unverified. | `e2dbf94a2b1442d47f26ebc18af212c2594866cc021df3062ffc9e37b2f2b051` |
 
 ## Images
 
@@ -78,3 +92,33 @@ record public source locators, digests and visible details. The
 [Tracer record](../components/COMP-0007-tracer9-b5u-front-sub-harness.md#acquisition-and-delivery-provenance)
 identifies a different-stock comparator. Both component records document
 owner-reported delivery separately.
+
+## Sensor acquisition evidence
+
+| Evidence ID | Private source locator and date | SHA-256 |
+| --- | --- | --- |
+| `SENSOR-EV-INVOICE` | Baboon sensor invoice dated 2026-08-23. Byte-identical PDF from the project Drive archive and its Outlook attachment, retrieved 2026-12-30. Locate by evidence ID and digest in the private evidence store. | `8470d9280dba61bb1e185357d23e534850f0649307bdbd4a7caf0f7c0fc8603e` |
+
+Five sensor lines list seller stocks `000001764526` (MAP),
+`000001631603` (temperature), `000001631593` and `000001631605`
+(oxygen), and `000001631688` (seller-described `Snelheids Sensor`).
+The artifact establishes transaction and seller provenance. Per-unit
+technical identity needs separate evidence. Owner originals remain in the
+private project Drive image archive. The
+[sensor companion](../research/evidence/RESEARCH-0007-engine-management-sensor-evidence.md#source-and-recovery-register),
+[B5Y component record](../components/COMP-0010-owner-observed-b5y-marked-module-candidate.md#recovered-owner-photographs-and-procurement)
+and [left-switch record](../components/COMP-0008-tracer-900-gt-left-handlebar-switch.md#recovered-2026-12-30-archive-and-donor-sources)
+list private photo locators, digests and evidence limits. Originals and
+private invoice or mailbox details remain outside the repository.
+
+
+## Rider-control acquisition evidence
+
+These Outlook attachments were recovered on 2026-12-30. Locate originals
+by evidence ID and digest in the private evidence store.
+
+| Evidence ID | Date and bounded provenance | SHA-256 |
+| --- | --- | --- |
+| `SWITCH-EV-RIGHT` | 2026-08-09 invoice. Seller line `000001850961` identifies a 2023–2024 MTT890/B5U right switch. It matches the tag in archive photo `IMG-C3D41733`. The invoice does not establish an OEM part number or electrical interface. | `4cb7643e8092da3bac21966087c5b01a2749b4f0ce148aa62a050c8843feee24` |
+| `SWITCH-EV-OLDER` | 2026-07-24 invoice. Older 2018–2020 Tracer 900 GT stock `000001337504` is sold as a throttle grip and `000001358549` as a right switch, consistent with photos `IMG-10887115` and `IMG-C3085754`. | `2b01c95674f3a6d32437f9f29a36c5456b9b2f0ce26d63860d55beb41b9c1769` |
+| `SWITCH-EV-CREDIT` | 2026-08-11 credit for older stock `000001358549`. The older entries cannot identify the present left or right switch candidates. | `446833b4ae9706c4cb346441f314de731a36e2bfad5f603830ca3c1b0a0f238f` |

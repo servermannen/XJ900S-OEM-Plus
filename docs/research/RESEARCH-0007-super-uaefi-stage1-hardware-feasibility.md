@@ -470,6 +470,10 @@ future use.
 The static mapping separates GNDA from power/chassis ground. It does not
 accept a grounding, protection, or harness architecture.
 
+The [engine-management sensor evidence](evidence/RESEARCH-0007-engine-management-sensor-evidence.md)
+register separates candidate acquisition, donor specifications, unidentified
+sensor interfaces and delivered-unit verification.
+
 ### MAP candidate reconciliation
 
 **Status: Unverified**
@@ -503,6 +507,10 @@ rusEFI calibration implementation, power-up behavior, wiring protection, and
 retained validation evidence are established under a technically reviewed
 method. No powered sensor test is authorized from generic three-pin automotive
 sensor assumptions.
+
+The December 30 recovery of archive photos and procurement evidence is
+recorded in the [sensor evidence companion](evidence/RESEARCH-0007-engine-management-sensor-evidence.md#oxygen-sensing-and-wideband).
+The earlier discussion below preserves the original technical boundaries.
 
 ### O2 / lambda candidate reconciliation
 
@@ -653,6 +661,11 @@ B4-B7 remain reserved for later sequential-ignition capability.
 - The on-hand B5Y module candidate has no shutdown authority in this
   allocation. The on-hand B5Y-marked module candidate is tracked separately in
   [COMP-0010](../components/COMP-0010-owner-observed-b5y-marked-module-candidate.md).
+
+See the [independent fall-sensor evidence](evidence/RESEARCH-0007-engine-management-sensor-evidence.md#direct-level-1-fall-sensing)
+and [Level 2 cross-level interface study](RESEARCH-0017-level-2-body-control-and-instrumentation-architecture.md#cross-level-interfaces-and-diagnostics)
+for the scope of the proposed interfaces and remaining independent-shutdown
+and warning verification questions.
 
 ## 15. Future reserved resources
 
