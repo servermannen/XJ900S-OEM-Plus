@@ -6,6 +6,7 @@
 
 - [Project source files in Google Drive](references/drive-source-files.md)
 - [System requirements](requirements/system-requirements.md)
+- [FDS-02 Fuel Delivery System Requirements (Rev. 0.3)](requirements/fuel-delivery-system-requirements.md)
 - [First-start DBW requirements (Draft / Proposal)](requirements/dbw-first-start-requirements.md)
 - [System architecture](architecture/system-architecture.md)
 - [Decisions](decisions/README.md)
